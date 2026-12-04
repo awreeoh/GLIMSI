@@ -4404,5 +4404,1523 @@
         ]
       }
     ]
+  },
+  "freeStoryTemplates": {
+    "en": [
+      {
+        "id": "free-first-day-butterflies",
+        "emoji": "🎒",
+        "title": "First-Day Butterflies",
+        "scenario": "Glimsi rubbed {glimsi:his|her} eyes and sat up in {glimsi:his|her} cozy bed. Sunlight peeked through the curtains on the first morning of kindergarten. {glimsi:His|Her} tummy felt fluttery, like tiny butterflies were dancing inside. {glimsi:He|She} took a deep breath and wondered if anyone else felt the same way.",
+        "prompt": "Glimsi wakes up with a fluttery tummy on the first morning of kindergarten, and finds out that the new girl beside her feels exactly the same way.",
+        "fullText": "Glimsi rubbed {glimsi:his|her} eyes and sat up in {glimsi:his|her} cozy bed. Sunlight peeked through the curtains on the first morning of kindergarten. {glimsi:His|Her} tummy felt fluttery, like tiny butterflies were dancing inside. {glimsi:He|She} took a deep breath and wondered if anyone else felt the same way.\n\nAfter breakfast, Glimsi walked into the bright kindergarten room with {glimsi:his|her} backpack. Colorful drawings covered the walls, and soft rugs waited for story time. {glimsi:He|She} saw tables with crayons and blocks, and {glimsi:his|her} heart beat a little faster. Glimsi wanted to make new friends and learn new things, but the fluttery feeling made {glimsi:him|her} pause.\n\nA teacher with a warm smile showed Glimsi to a table near the window. Glimsi sat down on a little chair and looked around. Next to {glimsi:him|her} was a {friend2:boy|girl} with curly hair and big eyes. The {friend2:boy|girl} looked down at {friend2:his|her} hands and did not say anything at first.\n\n[Glimsi] Hi, my name is Glimsi. This is my first day too.\n\n[{friend2}] Hi, I am {friend2}. My tummy feels all fluttery, like butterflies are flying around in there.\n\nGlimsi smiled because {glimsi:he|she} knew exactly what {friend2} meant. The fluttery feeling was not so lonely now. {friend1}, a {friend1:boy|girl} with a friendly grin, sat across from them and unpacked {friend1:his|her} crayons.\n\n[{friend1}] I brought blue and green crayons. Do you want to draw something together?\n\n[Glimsi] Yes, that sounds fun. {friend2}, do you want to draw with us? My tummy feels fluttery too, just like yours.\n\n[{friend2}] Really? I thought I was the only one. Drawing might make the butterflies calm down a little.\n\nThe three of them began to draw. Glimsi picked a yellow crayon and made a big sun. {friend2} drew a house with flowers all around it. {friend1} added a swing set in the yard. As they drew, Glimsi felt {glimsi:his|her} tummy settle just a bit.\n\nThe teacher came over and saw their picture. She said it was beautiful and asked them to tell a story about it. Glimsi thought for a moment and then spoke up.\n\n[Glimsi] In our picture the sun is shining on a new day. The butterflies in our tummies are learning to fly together.\n\n[{friend2}] That is a good story. My butterflies feel smaller now that I have friends to talk to.\n\n[{friend1}] Mine too. Look, the bell is ringing for circle time. We can sit together.\n\nThey put away their crayons and walked to the colorful rug. Glimsi sat between {friend2} and {friend1}. The teacher sang a welcome song, and everyone clapped along. Glimsi looked at {glimsi:his|her} new friends and felt happy.\n\nDuring free play, Glimsi, {friend2}, and {friend1} built a tall tower with blocks. The fluttery feeling had turned into excitement. They laughed when the tower wobbled but did not fall. {friend2} added one more block carefully.\n\n[{friend2}] We did it. Kindergarten is not so scary when we help each other.\n\n[Glimsi] I am glad we found out we felt the same way this morning. Now we can have fun together every day.\n\nThe morning passed with songs, stories, and games. When it was time to go home, Glimsi hugged {glimsi:his|her} new friends goodbye. {glimsi:His|Her} tummy felt calm and full of good memories. {glimsi:He|She} waved to {friend2} and {friend1} as {glimsi:he|she} walked out the door with a big smile.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Noah",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "nˈOə",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Lucy",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "lˈusi",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "What did Glimsi feel in {glimsi:his|her} tummy on the first morning?",
+            "answers": [
+              "fluttery like butterflies",
+              "very hungry",
+              "sleepy"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Glimsi felt fluttery like butterflies, and so did {friend2}."
+          },
+          {
+            "id": "q2",
+            "question": "What did Glimsi, {friend2}, and {friend1} draw together?",
+            "answers": [
+              "a sun, a house with flowers, and a swing set",
+              "a car and a boat",
+              "only circles"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "They drew a sun, a house with flowers, and a swing set."
+          },
+          {
+            "id": "q3",
+            "question": "Where did they sit during circle time?",
+            "answers": [
+              "on the colorful rug together",
+              "at separate tables",
+              "outside on the grass"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "They sat on the colorful rug together during circle time."
+          }
+        ],
+        "endingState": {
+          "location": "kindergarten classroom",
+          "heroState": "happy and calm with new friends",
+          "castPresent": [
+            "Glimsi",
+            "{friend1}",
+            "{friend2}"
+          ],
+          "completedActivity": "making friends and drawing together on the first day",
+          "importantObjects": [
+            "crayons",
+            "drawing of sun and house",
+            "blocks"
+          ],
+          "openThreads": [
+            "what will happen on the next day of kindergarten"
+          ],
+          "endingImage": "Glimsi waving goodbye to {friend2} and {friend1} with a smile"
+        },
+        "askGlimsi": [
+          {
+            "question": "Why did my tummy feel fluttery?",
+            "answer": "It was my very first day of kindergarten, so it felt like tiny butterflies were dancing inside me."
+          },
+          {
+            "question": "What did we draw together?",
+            "answer": "I drew a big yellow sun, {friend2} drew a house with flowers, and {friend1} added a swing set."
+          },
+          {
+            "question": "What made the butterflies calm down?",
+            "answer": "Finding out {friend2} felt the same way. Then drawing and building a tower with my new friends made them turn into excitement."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Emma",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "ˈɛmə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Max",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "mˈæks",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      },
+      {
+        "id": "free-the-loudest-feeling",
+        "emoji": "🧱",
+        "title": "The Tower That Tumbled",
+        "scenario": "In a sunny corner of the playroom, Glimsi sat on a soft blue rug with {glimsi:his|her} favorite wooden blocks scattered all around {glimsi:him|her}. {glimsi:He|She} wanted to build the tallest tower {glimsi:he|she} had ever made, one that reached up like a giant tree. Glimsi picked up each block carefully and stacked them one by one, humming a little song to {glimsi:himself|herself}.",
+        "prompt": "A tower of blocks falls over and Glimsi feels a hot, loud anger rising up, until a friend shows her a way to let the storm pass through.",
+        "fullText": "In a sunny corner of the playroom, Glimsi sat on a soft blue rug with {glimsi:his|her} favorite wooden blocks scattered all around {glimsi:him|her}. {glimsi:He|She} wanted to build the tallest tower {glimsi:he|she} had ever made, one that reached up like a giant tree. Glimsi picked up each block carefully and stacked them one by one, humming a little song to {glimsi:himself|herself}.\n\nHigher and higher the tower grew. Glimsi smiled as {glimsi:he|she} placed the bright red block on top. It wobbled just a little, but it stayed. {glimsi:He|She} reached for another block when {glimsi:his|her} elbow bumped the table. The whole tower swayed once, twice, and then crashed down with a loud clatter across the rug.\n\nGlimsi stared at the pile of blocks. {glimsi:His|Her} face grew warm. {glimsi:His|Her} hands tightened into fists. A hot, loud feeling rose inside {glimsi:him|her} like a storm rushing through {glimsi:his|her} chest. {glimsi:He|She} wanted to shout and kick the blocks across the room.\n\n[Glimsi] Why did you fall? I worked so hard on you!\n\n{friend1} and {friend2} were building a little house with blocks nearby. They looked up when they heard the crash. {friend1} set {friend1:his|her} block down gently and walked over to Glimsi.\n\n[{friend1}] I saw your tower fall, Glimsi. That big loud feeling looks like it is really strong right now.\n\nGlimsi nodded fast. The storm inside {glimsi:him|her} made {glimsi:him|her} want to stomp {glimsi:his|her} feet on the rug. {friend2} came closer too and sat down beside the scattered blocks.\n\n[{friend2}] Sometimes when I feel like a big storm is coming, I try to let it pass through like a cloud in the sky. Want to try with me?\n\nGlimsi took a big breath that shook a little. The hot feeling still pushed at {glimsi:his|her} ribs, but {glimsi:he|she} wanted to see what {friend2} meant. {glimsi:He|She} watched as {friend2} held out {friend2:his|her} hands with palms up.\n\n[{friend2}] First we can name the feeling. It is okay to say it out loud. Then we can breathe in slow like we are smelling a flower, and breathe out like we are blowing a big leaf across a pond.\n\n[Glimsi] It feels like hot loud anger. I do not like it.\n\n{friend1} smiled kindly. {friend1:He|She} picked up one fallen block and held it in {friend1:his|her} lap without stacking it.\n\n[{friend1}] That is a very big feeling, Glimsi. It is like thunder inside. But it will move on if we give it time. Want to try the breathing with us?\n\nGlimsi nodded again. {glimsi:He|She} copied {friend2} and held {glimsi:his|her} hands open. Together they breathed in slowly through their noses. Then they blew out gently, imagining the anger floating away like a fluffy cloud. Glimsi did it three more times. Each breath made the storm feel a little smaller and quieter.\n\nAfter the last breath, Glimsi looked at the blocks again. The hot feeling had cooled down enough that {glimsi:he|she} could pick one up without wanting to throw it. {glimsi:He|She} placed it neatly in a basket that {friend2} brought over.\n\n[Glimsi] The storm is passing now. Thank you for showing me how to let it go through.\n\n[{friend2}] You did it so well, Glimsi. Feelings come and go like weather. We can always make room for them and then watch them move along.\n\n{friend1} helped gather the rest of the blocks into the basket. Glimsi felt lighter now, like the playroom was bright again. {glimsi:He|She} decided {glimsi:he|she} would try building another tower later, when {glimsi:his|her} hands felt steady and calm.\n\n[{friend1}] Should we build something together this time? Maybe a wide bridge instead of a tall tower.\n\n[Glimsi] Yes, a bridge sounds nice. I feel ready now.\n\nThe three friends sat close on the rug and began placing blocks side by side. The playroom filled with the soft clicks of wood and the quiet sound of their breathing. Glimsi smiled as {glimsi:he|she} worked, knowing that even the loudest feelings could pass through if {glimsi:he|she} gave them a little time and space.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Ben",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "bˈɛn",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Ruby",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɹˈubi",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "What made Glimsi's tower fall over?",
+            "answers": [
+              "{glimsi:His|Her} elbow bumped the table",
+              "{friend1} knocked it",
+              "The blocks were too heavy"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Glimsi's elbow bumped the table and made the tower tumble."
+          },
+          {
+            "id": "q2",
+            "question": "What did {friend2} suggest to let the anger pass?",
+            "answers": [
+              "Breathe like smelling a flower and blowing a leaf",
+              "Run around the room",
+              "Shout very loud"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "{friend2} showed Glimsi how to breathe slowly in and out to let the feeling pass."
+          },
+          {
+            "id": "q3",
+            "question": "What did the friends decide to build after the tower fell?",
+            "answers": [
+              "A wide bridge",
+              "Another tall tower right away",
+              "A castle with flags"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "{friend1} suggested they build a wide bridge together."
+          }
+        ],
+        "endingState": {
+          "location": "playroom",
+          "heroState": "calm and ready to build again",
+          "castPresent": [
+            "Glimsi",
+            "{friend1}",
+            "{friend2}"
+          ],
+          "completedActivity": "letting the hot loud anger pass through with breathing",
+          "importantObjects": [
+            "wooden blocks",
+            "basket"
+          ],
+          "openThreads": [
+            "building a bridge together next time"
+          ],
+          "endingImage": "Glimsi, {friend1}, and {friend2} sitting peacefully on the rug with neatly stacked blocks nearby"
+        },
+        "askGlimsi": [
+          {
+            "question": "Why did my tower fall?",
+            "answer": "My elbow bumped the table, and the whole tower swayed and crashed onto the rug."
+          },
+          {
+            "question": "How did the angry storm go away?",
+            "answer": "{friend2} showed me how to name the feeling and breathe slowly, like smelling a flower and blowing a leaf across a pond."
+          },
+          {
+            "question": "What did we build after that?",
+            "answer": "A wide bridge, all three of us together, instead of a tall tower."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Lily",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "lˈɪli",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Tom",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "tˈɑm",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      },
+      {
+        "id": "free-the-puddle-explorers",
+        "emoji": "☔",
+        "title": "The Puddle Explorers",
+        "scenario": "The rain had just stopped falling in the park. Glimsi stood under a big leafy tree with {glimsi:his|her} friends {friend1} and {friend2}. Everything smelled fresh and wet. Little drops still slid from the branches and plinked onto the grass.",
+        "prompt": "After the rain stops, Glimsi and a friend discover that the park's biggest puddle holds a whole upside-down world, and they map every bit of it before it dries.",
+        "fullText": "The rain had just stopped falling in the park. Glimsi stood under a big leafy tree with {glimsi:his|her} friends {friend1} and {friend2}. Everything smelled fresh and wet. Little drops still slid from the branches and plinked onto the grass.\n\n[Glimsi] The rain is over. Let's go see what the park looks like now.\n\nThey walked together along the path. Their shoes made soft squishy sounds. Soon they reached the wide open grass where the biggest puddle had formed. It was as big as a small pond and perfectly still.\n\n[{friend1}] Look at that puddle. It is huge today.\n\n[{friend2}] I see something in it. The clouds are down there and the trees too.\n\nGlimsi knelt at the edge. {glimsi:He|She} peered into the water. The puddle held a whole upside-down world. The sky was at the bottom and the ground was at the top. Trees reached downward with their leaves pointing to the sky. Even the park benches floated upside down in the reflection.\n\n[Glimsi] It is like another park right under the water. Everything is flipped over. We should make a map of it before the sun dries it all up.\n\n{friend1} found a smooth flat stone and set it beside the puddle as a starting point. {friend2} pulled a little notebook and a crayon from {friend2:his|her} pocket. Glimsi smiled and pointed across the water.\n\n[{friend2}] I will draw while you two tell me what you see.\n\nThey walked slowly around the puddle together. First they noticed the upside-down oak tree. Its wide branches stretched into the water and tiny leaves waved at the bottom of the puddle. Glimsi counted the branches.\n\n[Glimsi] The big oak has five main branches reaching down. And there is a bird nest in the reflection too.\n\n{friend1} crouched low to see better. A breeze made tiny ripples that wiggled the upside-down world for a moment. When the water calmed again they saw the park path curving along the far side.\n\n[{friend1}] The path looks like a smile turned upside down. It goes all the way around the puddle world.\n\n{friend2} drew the tree with its five branches and the curvy path. Next they spotted the bright red slide from the playground. In the puddle it pointed straight down like a red arrow from the sky. Glimsi walked to the other side to see where the slide would land in the reflection.\n\n[Glimsi] If we slid on that upside-down slide we would go up into the clouds. The ladder part is right under that yellow flower.\n\nA little yellow dandelion grew at the puddle's edge. Its reflection looked like a tiny sun shining upward from the water. {friend2} added the flower and the red slide to {friend2:his|her} drawing.\n\n[{friend2}] This map is getting full. What else is in the upside-down park?\n\nThey kept circling. {friend1} pointed out the park bench that stood on the grass. In the puddle its legs reached up like four thin trees. Glimsi noticed a shiny pebble at the bottom that looked like a small boat.\n\n[{friend1}] The bench is floating on the sky. And that pebble could be a boat sailing across the clouds.\n\n[Glimsi] Let's add the four legs of the bench and the pebble boat to the map. We have almost everything now.\n\n{friend2} drew carefully. The sun began to feel warmer and the edges of the puddle started to shrink just a little. Glimsi saw one last thing near the middle. A fluffy white cloud floated across the real sky and its reflection made a soft white hill in the upside-down world.\n\n[Glimsi] There is a cloud hill right in the middle of the puddle park. Draw a puffy circle there.\n\n{friend2} finished the last mark. The three friends stood back and looked at the notebook map. It showed the upside-down tree, the smiling path, the red slide, the yellow flower, the bench with four legs, the pebble boat, and the cloud hill. The puddle was a little smaller now but still held its secret world.\n\n[{friend2}] Our map has every bit of the upside-down park.\n\n[{friend1}] We found it all before the water went away.\n\nGlimsi touched the edge of the puddle one more time. The water felt cool on {glimsi:his|her} finger. {glimsi:He|She} looked at {glimsi:his|her} friends and smiled.\n\n[Glimsi] Next time it rains we can come back and see if the upside-down world comes again.\n\nThey folded the map and walked back along the path. The sun shone on the grass and the big puddle slowly grew smaller, but the three friends carried their drawing of the secret world safely in {friend2}'s notebook.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Jack",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "dʒˈæk",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Zoe",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "zˈOi",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "What did the friends use to make their map?",
+            "answers": [
+              "a notebook and crayon",
+              "sticks and leaves",
+              "a big rock"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "{friend2} used {friend2:his|her} notebook and crayon to draw the map."
+          },
+          {
+            "id": "q2",
+            "question": "How many main branches did the upside-down oak tree have?",
+            "answers": [
+              "three",
+              "five",
+              "seven"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Glimsi counted five main branches on the upside-down oak tree."
+          },
+          {
+            "id": "q3",
+            "question": "What did the park bench look like in the puddle?",
+            "answers": [
+              "floating on the sky with four legs up",
+              "tipped over on its side",
+              "completely gone"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "In the puddle the bench looked like it was floating on the sky with its four legs reaching up."
+          }
+        ],
+        "endingState": {
+          "location": "park",
+          "heroState": "happy with the completed map",
+          "castPresent": [
+            "Glimsi",
+            "{friend1}",
+            "{friend2}"
+          ],
+          "completedActivity": "mapping the upside-down world in the puddle",
+          "importantObjects": [
+            "notebook map",
+            "big puddle"
+          ],
+          "openThreads": [
+            "returning after the next rain"
+          ],
+          "endingImage": "Glimsi, {friend1}, and {friend2} walking away from the shrinking puddle while holding a notebook"
+        },
+        "askGlimsi": [
+          {
+            "question": "What did we see in the big puddle?",
+            "answer": "A whole upside-down park, with the sky at the bottom and the trees reaching down."
+          },
+          {
+            "question": "Who drew our map?",
+            "answer": "{friend2} drew it in {friend2:his|her} little notebook while {friend1} and I told {friend2:him|her} everything we saw."
+          },
+          {
+            "question": "What looked like a little boat?",
+            "answer": "A shiny pebble at the bottom of the puddle. It looked like a boat sailing across the clouds."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Anna",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "ˈænə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Leo",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "lˈiO",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      },
+      {
+        "id": "free-grandpas-secret-recipe",
+        "emoji": "🥞",
+        "title": "Glimsi's Sunday Pancakes",
+        "scenario": "Sunlight streamed through the kitchen window onto the big wooden table where Grandpa always made Sunday pancakes. Today everything felt different because Glimsi was in charge for the very first time. {glimsi:He|She} stood on a stool wearing {glimsi:his|her} favorite striped apron, feeling proud and a little fluttery inside. {glimsi:His|Her} friends {friend1} and {friend2} had come over to help, and they sat at the table swinging their legs and smiling at {glimsi:him|her}.",
+        "prompt": "Glimsi is in charge of the Sunday pancakes for the first time, but the last ingredient on Grandpa's handwritten recipe card is smudged, so she and two friends have to work out what is missing.",
+        "fullText": "Sunlight streamed through the kitchen window onto the big wooden table where Grandpa always made Sunday pancakes. Today everything felt different because Glimsi was in charge for the very first time. {glimsi:He|She} stood on a stool wearing {glimsi:his|her} favorite striped apron, feeling proud and a little fluttery inside. {glimsi:His|Her} friends {friend1} and {friend2} had come over to help, and they sat at the table swinging their legs and smiling at {glimsi:him|her}.\n\n[Glimsi] I want to make the pancakes exactly like Grandpa does so everyone will be happy when they wake up.\n\nGlimsi carefully unfolded the old handwritten recipe card that Grandpa had left for {glimsi:him|her}. The first lines were easy to read: two cups of flour, one cup of milk, one egg, a pinch of salt, and two teaspoons of baking powder. {glimsi:He|She} gathered the bowls and spoons while {friend1} measured the flour and {friend2} cracked the egg into a blue bowl without making a mess.\n\n[{friend1}] This is going to be the best breakfast ever.\n\n[{friend2}] I love helping you, Glimsi.\n\nThey stirred everything together until the batter looked smooth and thick. Glimsi reached for the last line on the recipe card, but the final ingredient was smudged with what looked like a coffee drop or maybe syrup from last Sunday. Only a blurry word remained that might have started with a b or maybe a v. The three friends stared at the card, their faces close together.\n\n[Glimsi] The last thing we need is all smudged. I can't tell what it says and I don't want to ruin the pancakes.\n\nA gentle worry settled over the sunny kitchen. Glimsi bit {glimsi:his|her} lip and looked around at the jars and boxes on the shelves. {friend1} scratched {friend1:his|her} head and {friend2} tapped {friend2:his|her} fingers on the table as they thought hard about what could make the pancakes taste just right.\n\n[{friend1}] Maybe it's butter? Grandpa always uses butter in the pan but that might not be in the batter.\n\n[{friend2}] Or could it be vanilla? That smells so nice when my mom bakes.\n\nGlimsi thought about the times {glimsi:he|she} had watched Grandpa cook. {glimsi:He|She} remembered how he would taste a tiny bit of the batter on a spoon and nod with a happy smile. {glimsi:He|She} decided they should try to figure it out together without guessing too wildly. First {glimsi:he|she} poured a little of the batter into a small cup and tasted it carefully. It felt a bit plain, like it needed something sweet and warm to make it special.\n\n[Glimsi] It needs something that makes it taste cozy like Grandpa's pancakes. Let's look at everything in the cupboard that starts with b or v.\n\nThey opened the cupboard doors and lined up possible ingredients on the counter: a bottle of vanilla, a jar of brown sugar, a small box of baking soda, and a little bottle of blueberry syrup. Glimsi picked up the vanilla first and let each friend smell it. The sweet scent reminded them of cookies and cakes.\n\n[{friend2}] Vanilla smells like the pancakes Grandpa makes on special days.\n\nNext they considered the brown sugar. Glimsi let a tiny pinch melt on {glimsi:his|her} tongue and thought it might make the pancakes too sweet. {friend1} suggested they add just a drop of vanilla to a small test batch of batter. They mixed it in a separate bowl and Glimsi poured a tiny pancake onto the warm pan. It sizzled gently and turned a lovely golden color.\n\n[{friend1}] That looks perfect. Let's see how it tastes when it's ready.\n\nWhen the little test pancake cooled enough, Glimsi cut it into three pieces. They each took a bite and their faces lit up with the familiar flavor. It tasted just like Grandpa's Sunday pancakes, warm and comforting with that hint of something special.\n\n[Glimsi] It was vanilla all along. The smudge looked like it could have been that word. I'm so glad we worked it out together.\n\n[{friend2}] You did it, Glimsi. These will be wonderful.\n\nWith happy confidence Glimsi added a teaspoon of vanilla to the big bowl of batter and gave it one last gentle stir. The kitchen filled with the cozy smell of cooking pancakes as {glimsi:he|she} poured circles onto the pan. {friend1} set the table with plates and forks while {friend2} poured orange juice. Soon the pancakes were stacked high, golden and fluffy, ready for everyone.\n\n[Glimsi] We solved the smudged recipe and made breakfast together.\n\nGrandpa walked into the kitchen just then, rubbing his eyes and smiling at the sight. The pancakes tasted perfect, and Glimsi felt warm inside knowing {glimsi:he|she} had taken care of Sunday breakfast with {glimsi:his|her} friends by {glimsi:his|her} side. They all sat down to eat, chatting and laughing as the morning sun grew brighter.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Finn",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "fˈɪn",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Daisy",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "dˈAzi",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "Who was in charge of making the Sunday pancakes for the first time?",
+            "answers": [
+              "Glimsi",
+              "{friend1}",
+              "{friend2}"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Glimsi was in charge of the pancakes, as stated at the beginning of the story."
+          },
+          {
+            "id": "q2",
+            "question": "What was the last ingredient on the smudged recipe card?",
+            "answers": [
+              "vanilla",
+              "butter",
+              "brown sugar"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "The friends discovered the missing ingredient was vanilla after testing."
+          },
+          {
+            "id": "q3",
+            "question": "What did Glimsi, {friend1}, and {friend2} do to work out the missing ingredient?",
+            "answers": [
+              "smelled and tested small amounts",
+              "called Grandpa",
+              "used only flour"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "They smelled ingredients and made a tiny test pancake to discover it was vanilla."
+          }
+        ],
+        "endingState": {
+          "location": "sunny family kitchen",
+          "heroState": "proud and happy after successfully making pancakes",
+          "castPresent": [
+            "Glimsi",
+            "{friend1}",
+            "{friend2}"
+          ],
+          "completedActivity": "making Sunday pancakes using the recipe with vanilla as the missing ingredient",
+          "importantObjects": [
+            "handwritten recipe card",
+            "bowl of pancake batter",
+            "stack of golden pancakes"
+          ],
+          "openThreads": [],
+          "endingImage": "Glimsi, {friend1}, and {friend2} sitting at the kitchen table eating pancakes together with smiles"
+        },
+        "askGlimsi": [
+          {
+            "question": "Why couldn't we read the recipe?",
+            "answer": "The last ingredient was smudged, maybe by a drop of coffee or syrup from last Sunday."
+          },
+          {
+            "question": "What was the secret ingredient?",
+            "answer": "Vanilla! It made the pancakes taste warm and cozy, just like Grandpa's."
+          },
+          {
+            "question": "How did we find out?",
+            "answer": "We tasted the batter, lined up everything that started with b or v, and made a tiny test pancake with a drop of vanilla."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Rosa",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "ɹˈOzə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Sam",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "sˈæm",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      },
+      {
+        "id": "free-the-lost-sock-mystery",
+        "emoji": "🧦",
+        "title": "The Lost Sock Mystery",
+        "scenario": "One sunny morning in their cozy family house, Glimsi sat on the edge of {glimsi:his|her} bed and pulled on {glimsi:his|her} favorite pair of striped socks. {glimsi:He|She} loved how the bright blue and yellow stripes danced when {glimsi:he|she} wiggled {glimsi:his|her} toes. But when {glimsi:he|she} reached for the second sock, {glimsi:his|her} hand found only empty space on the floor. Glimsi looked under the blanket, behind the pillow, and even inside {glimsi:his|her} slippers, but the striped sock had vanished.",
+        "prompt": "One striped sock has vanished, so Glimsi turns detective and follows the clues through the whole house, questioning everyone she meets along the way.",
+        "fullText": "One sunny morning in their cozy family house, Glimsi sat on the edge of {glimsi:his|her} bed and pulled on {glimsi:his|her} favorite pair of striped socks. {glimsi:He|She} loved how the bright blue and yellow stripes danced when {glimsi:he|she} wiggled {glimsi:his|her} toes. But when {glimsi:he|she} reached for the second sock, {glimsi:his|her} hand found only empty space on the floor. Glimsi looked under the blanket, behind the pillow, and even inside {glimsi:his|her} slippers, but the striped sock had vanished.\n\n{glimsi:He|She} stood up with one sock on and one foot bare. Today {glimsi:he|she} wanted to wear {glimsi:his|her} special striped socks while {glimsi:he|she} played, so {glimsi:he|she} decided to turn into a detective and follow the clues through the whole house. Glimsi grabbed {glimsi:his|her} magnifying glass from the toy shelf and slipped it into {glimsi:his|her} pocket. With a determined smile, {glimsi:he|she} began {glimsi:his|her} search.\n\nFirst {glimsi:he|she} tiptoed into the hallway and spotted a tiny blue thread caught on the corner of the rug. It looked just like the stripe from {glimsi:his|her} missing sock. Glimsi knelt down and followed the thread with {glimsi:his|her} eyes. It led toward the living room. {glimsi:He|She} felt a little thrill of discovery and kept going.\n\nIn the living room, {friend1} was stacking blocks into a tall tower. Glimsi cleared {glimsi:his|her} throat and held up {glimsi:his|her} one striped sock for {friend1:him|her} to see.\n\n[Glimsi] {friend1}, have you seen my other striped sock? I found a blue thread in the hallway that looks like it came from my sock.\n\n[{friend1}] I saw something blue and stripy earlier, but I thought it was one of my toy cars. Maybe it rolled under the couch when I was cleaning up.\n\nGlimsi crouched low and peered under the couch with {glimsi:his|her} magnifying glass. {glimsi:He|She} spotted a small yellow stripe poking out from behind a dusty ball. {glimsi:He|She} reached in carefully and pulled out a crumpled piece of paper instead. No sock. Still, the yellow stripe gave {glimsi:him|her} another clue. {glimsi:He|She} thanked {friend1} and continued {glimsi:his|her} detective work.\n\nNext {glimsi:he|she} walked into the sunny kitchen where {friend2} was arranging fruit in a bowl. Glimsi showed {friend2:him|her} the single sock and the yellow thread {glimsi:he|she} had found.\n\n[Glimsi] {friend2}, I am looking for my missing striped sock. I followed a blue thread from my room and a yellow one from the living room. Have you noticed anything stripy today?\n\n[{friend2}] I saw a sock near the laundry basket when I carried the towels. It might have hopped in there by itself. Socks can be sneaky sometimes.\n\nGlimsi laughed softly at the idea of a hopping sock. {glimsi:He|She} checked the laundry basket, but it held only folded shirts and pants. Then {glimsi:he|she} noticed a trail of tiny blue and yellow threads leading toward the back door. {glimsi:He|She} followed them step by step, {glimsi:his|her} bare foot making soft pats on the cool floor.\n\nOutside on the little porch, Glimsi discovered {glimsi:his|her} missing striped sock draped over the handle of the broom. It must have stuck there when the wind blew the laundry earlier. {glimsi:He|She} picked it up and held the pair together, feeling happy that {glimsi:his|her} detective work had paid off. The threads had been real clues after all.\n\nGlimsi skipped back inside with both socks now on {glimsi:his|her} feet. {glimsi:He|She} found {friend1} and {friend2} in the living room and showed them {glimsi:his|her} prize.\n\n[Glimsi] I followed every clue through the house and found my sock on the porch broom. Thank you both for helping me with your answers.\n\n[{friend1}] You make a very good detective, Glimsi.\n\n[{friend2}] Now your feet can dance together again in those bright stripes.\n\nGlimsi wiggled {glimsi:his|her} toes so the stripes danced once more. {glimsi:He|She} put {glimsi:his|her} magnifying glass away and joined {glimsi:his|her} friends to build a block tower that reached all the way to the sky. The house felt warm and full of laughter, and Glimsi's favorite socks stayed safely on {glimsi:his|her} feet for the rest of the happy day.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Leo",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "lˈiO",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Ella",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ˈɛlə",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "Where did Glimsi first find a blue thread from {glimsi:his|her} sock?",
+            "answers": [
+              "under the couch",
+              "in the hallway",
+              "on the porch"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Glimsi spotted the tiny blue thread on the corner of the rug in the hallway."
+          },
+          {
+            "id": "q2",
+            "question": "Who told Glimsi the sock might be in the laundry basket?",
+            "answers": [
+              "{friend1}",
+              "{friend2}",
+              "no one"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "{friend2} said {friend2:he|she} saw a sock near the laundry basket."
+          },
+          {
+            "id": "q3",
+            "question": "Where was the missing striped sock finally found?",
+            "answers": [
+              "under the couch",
+              "on the porch broom",
+              "in the kitchen bowl"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Glimsi discovered {glimsi:his|her} sock draped over the handle of the broom on the porch."
+          }
+        ],
+        "endingState": {
+          "location": "family house living room",
+          "heroState": "happy with both striped socks on {glimsi:his|her} feet",
+          "castPresent": [
+            "Glimsi",
+            "{friend1}",
+            "{friend2}"
+          ],
+          "completedActivity": "solved the lost sock mystery by following clues and questioning everyone",
+          "importantObjects": [
+            "striped socks",
+            "magnifying glass",
+            "blue and yellow threads"
+          ],
+          "openThreads": [],
+          "endingImage": "Glimsi smiling with both striped socks on while building a tall block tower with {friend1} and {friend2}"
+        },
+        "askGlimsi": [
+          {
+            "question": "Where was my missing sock?",
+            "answer": "On the porch, hanging on the handle of the broom. The wind must have put it there."
+          },
+          {
+            "question": "What clues did I follow?",
+            "answer": "Tiny blue and yellow threads from my striped sock, all the way through the house."
+          },
+          {
+            "question": "What did I use to look for clues?",
+            "answer": "My magnifying glass from the toy shelf, just like a real detective."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Mia",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "mˈiə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Ben",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "bˈɛn",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      },
+      {
+        "id": "free-the-sleepy-lighthouse",
+        "emoji": "🌊",
+        "title": "The Sleepy Lighthouse",
+        "scenario": "High on a rocky cliff beside the dark sea stood a little lighthouse. Its beam swept slowly across the waves every night so boats could find their way. One quiet evening the lighthouse felt very tired. Its light flickered a bit weaker than usual.",
+        "prompt": "A little lighthouse is tired of shining all night, until Glimsi sits with it and they count the boats it has quietly guided safely home.",
+        "fullText": "High on a rocky cliff beside the dark sea stood a little lighthouse. Its beam swept slowly across the waves every night so boats could find their way. One quiet evening the lighthouse felt very tired. Its light flickered a bit weaker than usual.\n\n[Glimsi] Hello there. You look sleepy tonight.\n\nGlimsi had come for a bedtime walk along the cliff path with {glimsi:his|her} friends {friend1} and {friend2}. The salty air felt cool and the waves whispered softly below. {glimsi:He|She} stopped beside the striped tower and looked up at its glowing top.\n\n[{friend1}] The lighthouse does look a little dim this evening.\n\n[{friend2}] Maybe it needs a rest.\n\nGlimsi thought about how the lighthouse worked hard all night long. {glimsi:He|She} sat down on a smooth flat rock right at the base of the tower and leaned back against the cool stone. The others sat nearby on the grass.\n\n[Glimsi] I will stay right here with you for a while. We can keep each other company until you feel better.\n\nThe lighthouse beam turned in its slow circle overhead. A soft humming sound came from inside the tower like a tired sigh. Glimsi watched the beam paint a golden path across the black water. Far out at sea tiny lights bobbed along that path.\n\n[Glimsi] Look at those boats. Your light is helping them find the harbor even when you feel sleepy.\n\n{friend1} pulled a soft blanket from {friend1:his|her} bag and tucked it around Glimsi's shoulders. {friend2} found some smooth pebbles and placed them in a little pile so they could use them for counting. The night grew quieter. Only the gentle lap of waves and the steady sweep of the light could be heard.\n\n[{friend2}] Shall we count the boats together?\n\n[Glimsi] Yes. Every boat that passes safely is thanks to your bright beam.\n\nGlimsi pointed each time a new light appeared on the water. The first boat was a small fishing vessel with red and white stripes on its hull. It followed the golden path straight toward the harbor. Glimsi dropped one pebble into {friend2}'s lap.\n\n[Glimsi] That makes one boat safely home.\n\nNext came a bigger boat with tall masts and white sails folded neatly. Its deck lights twinkled like stars. Glimsi dropped a second pebble. {friend1} counted quietly under {friend1:his|her} breath while the lighthouse beam kept turning.\n\n[{friend1}] The second boat is safe too.\n\nA third boat appeared, low in the water and carrying crates of fresh fish. Its engine made a soft chugging sound that mixed with the waves. Glimsi added another pebble. The lighthouse seemed to hum a little louder now, almost like a happy sigh.\n\n[Glimsi] Three boats have found their way because of you.\n\nThey kept counting. A ferry with rows of glowing windows passed next, then a speedboat that slowed down to follow the beam carefully. Each time Glimsi dropped a pebble and spoke in {glimsi:his|her} calm bedtime voice. {friend1} and {friend2} added their own gentle words of praise. The pile of pebbles in {friend2}'s lap grew slowly.\n\n[{friend2}] That was the fifth one.\n\n[Glimsi] And here comes the sixth, a little tugboat pulling a log raft behind it.\n\nThe night air felt softer. The lighthouse beam swept steadily without flickering anymore. After the seventh boat, a quiet sailboat with a single lantern on its bow, Glimsi rested {glimsi:his|her} head against the tower. The stone felt warm now, as if the lighthouse had relaxed.\n\n[Glimsi] Seven boats are safely home tonight. You did a wonderful job even though you felt tired. Now maybe you can shine a little more gently for the rest of the night.\n\nThe lighthouse answered with a steady golden glow that seemed softer and more peaceful. {friend1} and {friend2} stood up and stretched. Glimsi stayed sitting against the tower a moment longer, listening to the waves. Then {glimsi:he|she} rose too, brushing the dust from {glimsi:his|her} hands.\n\n[{friend1}] Time for us to head home as well.\n\n[{friend2}] Good night, lighthouse. Thank you for your light.\n\nGlimsi gave the tower one last gentle pat. The three friends walked back along the cliff path under a sky full of quiet stars. Behind them the lighthouse kept turning its beam, now steady and calm, guiding any late boats while the sea whispered good night.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Sam",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "sˈæm",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Mia",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "mˈiə",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "How many boats did Glimsi and {glimsi:his|her} friends count?",
+            "answers": [
+              "Five",
+              "Seven",
+              "Ten"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "They counted seven boats following the lighthouse beam safely home."
+          },
+          {
+            "id": "q2",
+            "question": "What did {friend2} collect to help with counting?",
+            "answers": [
+              "Shells",
+              "Pebbles",
+              "Sticks"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "{friend2} collected smooth pebbles so they could drop one for each boat."
+          },
+          {
+            "id": "q3",
+            "question": "Where did Glimsi sit while keeping the lighthouse company?",
+            "answers": [
+              "On the grass",
+              "On a smooth flat rock",
+              "Inside the tower"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Glimsi sat on a smooth flat rock right at the base of the lighthouse tower."
+          }
+        ],
+        "endingState": {
+          "location": "rocky cliff beside the sea",
+          "heroState": "calm and ready for bedtime",
+          "castPresent": [
+            "Glimsi"
+          ],
+          "completedActivity": "sat with the lighthouse and counted the boats it guided home",
+          "importantObjects": [
+            "pebbles for counting",
+            "soft blanket"
+          ],
+          "openThreads": [],
+          "endingImage": "peaceful lighthouse beam over calm dark sea at night"
+        },
+        "askGlimsi": [
+          {
+            "question": "Why was the lighthouse so sleepy?",
+            "answer": "It works hard all night so the boats can find their way, and its light was flickering a little."
+          },
+          {
+            "question": "How many boats did we count?",
+            "answer": "Seven boats came home safely, and {friend2} kept a pebble for every one."
+          },
+          {
+            "question": "What did {friend1} give me?",
+            "answer": "A soft blanket. {friend1:He|She} tucked it around my shoulders while we counted."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Ella",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "ˈɛlə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Jack",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "dʒˈæk",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      }
+    ],
+    "ro": [
+      {
+        "id": "free-first-day-butterflies-ro",
+        "emoji": "🎒",
+        "title": "Fluturi în burtă la grădiniță",
+        "scenario": "Într-o dimineață însorită de toamnă, Glimsi s-a trezit în patul {glimsi:lui|ei} mic și moale. Lumina blândă intra pe fereastră, iar afară se auzeau păsările cântând. Astăzi era prima zi de grădiniță și Glimsi simțea ceva ciudat în burtică. Era ca un stol de fluturi care zburau în toate direcțiile. Inima îi bătea puțin mai repede și mâinile îi erau cam reci.",
+        "prompt": "Glimsi wakes up with a fluttery tummy on the first morning of kindergarten, and finds out that the new girl beside her feels exactly the same way.",
+        "fullText": "Într-o dimineață însorită de toamnă, Glimsi s-a trezit în patul {glimsi:lui|ei} mic și moale. Lumina blândă intra pe fereastră, iar afară se auzeau păsările cântând. Astăzi era prima zi de grădiniță și Glimsi simțea ceva ciudat în burtică. Era ca un stol de fluturi care zburau în toate direcțiile. Inima îi bătea puțin mai repede și mâinile îi erau cam reci.\n\nMama a intrat în cameră zâmbind și i-a adus hainele noi, curate. Glimsi s-a îmbrăcat încet, gândindu-se la sala mare de la grădiniță, la jucăriile colorate și la toți copiii pe care îi va întâlni. Fluturii din burtică nu se opreau deloc. Când a ajuns la grădiniță, ținând strâns mâna mamei, Glimsi a văzut mulți copii care râdeau și alergau. {friend1}, {friend1:prietenul|prietena} {glimsi:lui|ei} de demult, era deja acolo și îi făcea cu mâna.\n\n[{friend1}] Bună, Glimsi! Vino să vezi ce cuburi frumoase avem azi.\n\nGlimsi a zâmbit slab și s-a apropiat de masă. Totuși, burtica {glimsi:lui|ei} continua să fluture. Doamna educatoare a aranjat copiii în cerc și fiecare și-a spus numele. Alături de Glimsi s-a așezat {friend2:un băiețel nou|o fetiță nouă}, cu părul castaniu și ochi mari și blânzi. {friend2:Băiețelul|Fetița} se numea {friend2}. {friend2:El|Ea} stătea foarte {friend2:liniștit|liniștită} și privea în jos spre podea.\n\nPrima activitate a fost să deseneze ceva care îi face fericiți. Glimsi a luat un creion roșu și a început să deseneze o floare mare și veselă. Dar mâna îi tremura puțin din cauza fluturilor. S-a uitat pe furiș la {friend2}. Și {friend2} desena, dar creionul {friend2:lui|ei} se mișca foarte încet. Glimsi a observat că {friend2} respira adânc, ca și cum ar fi încercat să se calmeze.\n\n[Glimsi] Eu sunt Glimsi. Tu ești {friend2:nou|nouă} aici, nu-i așa?\n\n[{friend2}] Da, sunt {friend2}. Burtica mea se simte ciudat azi. Ca și cum ar zbura ceva înăuntru.\n\n[Glimsi] Și a mea la fel! E ca un stol de fluturi colorați care nu stau locului. Mă simt așa de când m-am trezit.\n\n{friend2} a ridicat privirea și pentru prima dată a zâmbit. Ochii {friend2:lui|ei} s-au luminat puțin. Glimsi s-a simțit mai bine știind că nu era {glimsi:singurul|singura}. {glimsi,friend2:Ei|Ele} au continuat să deseneze împreună. Glimsi i-a arătat {friend2:lui Luca|Sofiei} cum să facă petalele florii rotunde și moi. {friend2} i-a arătat lui Glimsi cum să coloreze cerul cu nuanțe de albastru deschis.\n\n[{friend2}] Mi-a fost teamă că toți copiii de aici mă vor cunoaște deja și eu nu voi ști ce să spun. Dar tu ești foarte {glimsi:drăguț|drăguță}.\n\n[Glimsi] Și eu m-am temut că voi fi {glimsi:singur|singură} toată ziua. Hai să ne jucăm împreună după ce terminăm desenul. Putem construi un castel din cuburi, ca să avem un loc unde fluturii noștri să se odihnească.\n\n{friend1} a venit lângă {glimsi,friend2:ei|ele} când a văzut că vorbesc. {friend1:El|Ea} a adus câteva cuburi colorate și le-a așezat pe masă. Împreună au început să construiască. Glimsi a pus cuburile mari la bază, {friend2} a ales cele mici pentru turnuri, iar {friend1} a găsit o figurină de animal care să locuiască în castel. Pe măsură ce turnul creștea, fluturii din burtica lui Glimsi au început să se liniștească. Zburau mai încet acum, ca niște fluturi obosiți după o zi lungă de joacă.\n\n[{friend1}] Castelul nostru arată minunat. Ce bine că sunteți {glimsi,friend2:amândoi|amândouă} aici.\n\n[{friend2}] Da, acum burtica mea se simte mai bine. Cred că fluturii s-au oprit din zbor.\n\n[Glimsi] Și ai mei. Hai să punem o fereastră aici ca să vadă soarele. Grădinița e mult mai frumoasă când avem prieteni noi.\n\nAu râs {glimsi,friend1,friend2:toți|toate} trei când castelul s-a înclinat puțin, dar l-au îndreptat împreună. Doamna educatoare a venit să admire ce au făcut și le-a lăudat munca. Glimsi a simțit o căldură plăcută în piept. Fluturii din burtică se transformaseră acum în ceva liniștit și vesel, ca niște aripioare care plutesc ușor.\n\nCând a venit timpul să meargă acasă, Glimsi și {friend2} și-au promis că vor sta {glimsi,friend2:unul lângă altul|una lângă alta} și mâine. {friend1} le-a făcut cu mâna de la poartă. Glimsi a ieșit din grădiniță ținând desenul cu floarea în mână. Burtica {glimsi:lui|ei} era acum calmă și plină de bucurie. Prima zi de grădiniță se terminase frumos, cu {friend2:un nou prieten|o nouă prietenă} și cu amintiri colorate.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Matei",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "mɑtˈA",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Sofia",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "sˈOfiə",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "Ce simțea Glimsi în burtică dimineața?",
+            "answers": [
+              "Un stol de fluturi",
+              "O durere de cap",
+              "O foame mare"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Glimsi simțea un stol de fluturi zburând în burtică."
+          },
+          {
+            "id": "q2",
+            "question": "Cum se numea {friend2:băiețelul nou|fetița nouă} de lângă Glimsi?",
+            "answers": [
+              "{friend2:Andrei|Ana}",
+              "{friend2}",
+              "{friend2:Mihai|Elena}"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "{friend2:Băiețelul nou|Fetița nouă} se numea {friend2}."
+          },
+          {
+            "id": "q3",
+            "question": "Ce au construit împreună Glimsi, {friend2} și {friend1}?",
+            "answers": [
+              "O casă din paie",
+              "Un castel din cuburi",
+              "O mașină din carton"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Au construit un castel din cuburi."
+          }
+        ],
+        "endingState": {
+          "location": "grădiniță",
+          "heroState": "{glimsi:calm și bucuros|calmă și bucuroasă}, cu fluturii liniștiți",
+          "castPresent": [
+            "Glimsi",
+            "{friend2}",
+            "{friend1}"
+          ],
+          "completedActivity": "a desenat și a construit un castel din cuburi cu noii prieteni",
+          "importantObjects": [
+            "desenul cu floarea",
+            "castelul din cuburi"
+          ],
+          "openThreads": [
+            "promisiunea de a sta împreună mâine"
+          ],
+          "endingImage": "Glimsi zâmbind cu desenul în mână lângă {friend2} și {friend1}"
+        },
+        "askGlimsi": [
+          {
+            "question": "De ce aveam fluturi în burtică?",
+            "answer": "Era prima mea zi de grădiniță, așa că parcă un stol de fluturi zbura în toate direcțiile înăuntrul meu."
+          },
+          {
+            "question": "Ce am construit cu {friend2} și {friend1}?",
+            "answer": "Un castel din cuburi, ca fluturii noștri să aibă unde să se odihnească. {friend1} a găsit și un animăluț care să locuiască în el."
+          },
+          {
+            "question": "Cum s-au liniștit fluturii?",
+            "answer": "Când am aflat că și {friend2} simțea la fel, nu m-am mai simțit {glimsi:singur|singură}. Desenând și construind împreună, fluturii au zburat tot mai încet."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Ilinca",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "ilˈinkə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Luca",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "lˈukə",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      },
+      {
+        "id": "free-the-loudest-feeling-ro",
+        "emoji": "⛈️",
+        "title": "Furtuna din interior",
+        "scenario": "Într-o după-amiază însorită, Glimsi stătea în camera {glimsi:lui|ei} luminoasă, plină de jucării colorate. Pe covor, {glimsi:el|ea} construia un turn înalt din cuburi de lemn. Cuburile erau roșii, albastre și verzi, iar turnul creștea tot mai sus, aproape până la genunchii {glimsi:lui|ei}. Glimsi zâmbea {glimsi:fericit|fericită}, pentru că voia să facă cel mai înalt turn din lume.",
+        "prompt": "A tower of blocks falls over and Glimsi feels a hot, loud anger rising up, until a friend shows her a way to let the storm pass through.",
+        "fullText": "Într-o după-amiază însorită, Glimsi stătea în camera {glimsi:lui|ei} luminoasă, plină de jucării colorate. Pe covor, {glimsi:el|ea} construia un turn înalt din cuburi de lemn. Cuburile erau roșii, albastre și verzi, iar turnul creștea tot mai sus, aproape până la genunchii {glimsi:lui|ei}. Glimsi zâmbea {glimsi:fericit|fericită}, pentru că voia să facă cel mai înalt turn din lume.\n\nCu grijă, a așezat încă un cub pe vârf. Turnul se legăna puțin, dar stătea drept. Glimsi a respirat adânc și a luat alt cub, dorind să-l facă și mai înalt.\n\nDeodată, ușa s-a deschis puțin și o adiere de vânt a intrat în cameră. Cuburile de sus s-au clătinat. Turnul s-a înclinat încet, apoi a căzut cu un zgomot puternic pe covor. Cuburile s-au împrăștiat peste tot.\n\nGlimsi a simțit cum ceva fierbinte și zgomotos i se ridică în piept. Inima îi bătea tare, obrajii i s-au înroșit și simțea că vrea să strige. Era o furie mare, ca o furtună care urla înăuntrul {glimsi:lui|ei}. A strâns pumnii și s-a așezat pe podea lângă cuburi.\n\n[Glimsi] De ce a trebuit să cadă? Am muncit atât de mult la el!\n\nÎn acel moment, {friend1} și {friend2} au intrat în cameră. {friend1,friend2:Ei|Ele} au văzut cuburile împrăștiate și fața roșie a lui Glimsi. {friend1} s-a așezat lângă {glimsi:el|ea} pe covor, iar {friend2} a adus o pernă moale.\n\n[{friend1}] Glimsi, văd că turnul tău a căzut. Arăți {glimsi:supărat|supărată}. Ce simți acum?\n\n[Glimsi] Simt o furtună fierbinte în mine. Vreau să țip și să arunc cuburile. Este prea zgomotos!\n\n{friend2} a zâmbit blând și i-a pus perna în brațe. Glimsi a strâns perna tare, dar furtuna încă era acolo. {glimsi:El|Ea} a început să respire repede.\n\n[{friend2}] Când simt furtuna asta, încerc ceva care ajută. Vrei să încerci cu mine? Putem lăsa furtuna să treacă prin noi ca un nor care pleacă.\n\n[Glimsi] Cum? Furtuna este prea mare acum.\n\n{friend1} a adunat câteva cuburi și le-a pus lângă ei. {friend2} i-a arătat lui Glimsi cum să stea drept pe pernă. Glimsi a încercat să respire adânc, dar la început a fost greu. Furtuna încă îi făcea mâinile să tremure.\n\n[{friend2}] Închide ochii puțin și imaginează-ți că furtuna este un vânt care suflă prin copaci. Inspiră încet pe nas, ca și cum ai mirosi o floare, și expiră pe gură ca și cum ai sufla o frunză departe. Hai să facem asta împreună de trei ori.\n\nGlimsi a închis ochii. Prima respirație a fost scurtă și furioasă, dar a doua a fost mai lungă. A treia a făcut ca umerii {glimsi:lui|ei} să se relaxeze puțin. {friend1} a început să construiască un turn mic alături, fără să se grăbească.\n\n[{friend1}] Vezi, Glimsi? Furtuna trece dacă îi dăm timp. Putem construi din nou, dar mai încet de data asta. Vrei să punem un cub împreună?\n\n[Glimsi] Da, cred că da. Furtuna începe să se liniștească. Mulțumesc că m-ați ajutat să o las să treacă.\n\nÎmpreună, {glimsi,friend1,friend2:ei|ele} au ridicat cuburile unul câte unul. Glimsi respira regulat acum, iar furia fierbinte se transformase într-o căldură blândă care dispărea. Turnul nou era mai mic, dar stătea drept și frumos. {friend2} a aplaudat încet când ultimul cub a fost pus.\n\n[{friend2}] Ai făcut asta foarte bine, Glimsi. Furtuna a trecut și acum te simți mai {glimsi:calm|calmă}. Data viitoare când se întâmplă, știi cum să o lași să plece.\n\nGlimsi s-a așezat lângă noul turn și a zâmbit. Soarele intra pe fereastră, luminând cuburile colorate. {glimsi:El|Ea} se simțea {glimsi:ușor și fericit|ușoară și fericită} din nou, cu {friend1,friend2:prietenii|prietenele} {glimsi:lui|ei} lângă {glimsi:el|ea}. Camera era liniștită și plină de pace.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Vlad",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "vlˈɑd",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Miruna",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "miɹˈunə",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "Ce s-a întâmplat cu turnul de cuburi al lui Glimsi?",
+            "answers": [
+              "A rămas în picioare",
+              "A căzut peste tot",
+              "A devenit mai mare"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Turnul a căzut din cauza unei adieri de vânt, așa cum se spune clar în poveste."
+          },
+          {
+            "id": "q2",
+            "question": "Ce a simțit Glimsi după ce turnul a căzut?",
+            "answers": [
+              "O bucurie mare",
+              "O furie fierbinte ca o furtună",
+              "O oboseală liniștită"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Glimsi a simțit o furie fierbinte și zgomotoasă ridicându-se în {glimsi:el|ea}, exact cum descrie povestea."
+          },
+          {
+            "id": "q3",
+            "question": "Ce metodă i-a arătat {friend2} lui Glimsi pentru a lăsa furtuna să treacă?",
+            "answers": [
+              "Să alerge afară",
+              "Să respire adânc imaginându-și un vânt",
+              "Să arunce cuburile"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "{friend2} i-a arătat să inspire și să expire încet, imaginându-și furtuna ca un vânt care trece, așa cum este în poveste."
+          }
+        ],
+        "endingState": {
+          "location": "camera luminoasă cu jucării",
+          "heroState": "{glimsi:calm și zâmbitor|calmă și zâmbitoare}",
+          "castPresent": [
+            "Glimsi",
+            "{friend1}",
+            "{friend2}"
+          ],
+          "completedActivity": "construit un turn nou din cuburi după ce primul a căzut",
+          "importantObjects": [
+            "cuburi de lemn colorate",
+            "pernă moale"
+          ],
+          "openThreads": [],
+          "endingImage": "Glimsi zâmbind lângă turnul reconstruit cu {friend1} și {friend2}"
+        },
+        "askGlimsi": [
+          {
+            "question": "De ce a căzut turnul meu?",
+            "answer": "Ușa s-a deschis puțin și o adiere de vânt a clătinat cuburile de sus, iar turnul a căzut pe covor."
+          },
+          {
+            "question": "Cum a trecut furtuna din mine?",
+            "answer": "{friend2} m-a învățat să inspir încet, ca și cum aș mirosi o floare, și să expir ca și cum aș sufla o frunză departe. Am făcut asta de trei ori."
+          },
+          {
+            "question": "Ce am construit după aceea?",
+            "answer": "Un turn nou, cub cu cub, împreună cu {friend1} și {friend2}. Era mai mic, dar stătea drept și frumos."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Daria",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "dˈɑɹiə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Toma",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "tˈOmə",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      },
+      {
+        "id": "free-the-puddle-explorers-ro",
+        "emoji": "☔",
+        "title": "Exploratorii bălții",
+        "scenario": "După o ploaie blândă de vară, soarele a ieșit din nou peste parcul plin de verdeață. Glimsi, {friend1} și {friend2} ieșiseră la joacă de dimineață, dar acum stăteau sub un copac mare, așteptând să se oprească picăturile de pe frunze. Glimsi simțea cum inima îi bătea mai repede de nerăbdare. Voia să alerge din nou prin iarbă și să vadă ce s-a schimbat după ploaie.",
+        "prompt": "After the rain stops, Glimsi and a friend discover that the park's biggest puddle holds a whole upside-down world, and they map every bit of it before it dries.",
+        "fullText": "După o ploaie blândă de vară, soarele a ieșit din nou peste parcul plin de verdeață. Glimsi, {friend1} și {friend2} ieșiseră la joacă de dimineață, dar acum stăteau sub un copac mare, așteptând să se oprească picăturile de pe frunze. Glimsi simțea cum inima îi bătea mai repede de nerăbdare. Voia să alerge din nou prin iarbă și să vadă ce s-a schimbat după ploaie.\n\n[Glimsi] Haideți să mergem spre locul cu iarbă moale. Poate găsim ceva nou acolo.\n\n[{friend1}] Da, ploaia a fost mare. Cred că s-au format bălți peste tot.\n\n[{friend2}] Eu vreau să văd cea mai mare dintre ele. Poate e plină de surprize.\n\n{glimsi,friend1,friend2:Cei trei prieteni|Cele trei prietene} au pornit împreună pe poteca udă. Pământul mirosea a proaspăt și a flori udate. Când au ajuns în mijlocul parcului, au văzut-o: o băltoacă enormă, rotundă și lucioasă, care reflecta cerul albastru ca o oglindă. Glimsi s-a apropiat {glimsi:primul|prima} și s-a aplecat peste margine. Apa era atât de limpede încât se vedea totul inversat dedesubt.\n\n[Glimsi] Uitați-vă! Băltoaca asta arată ca o lume întreagă răsturnată. Văd copaci care cresc în jos și nori care plutesc pe fund.\n\n[{friend1}] Ai dreptate. Parcă e un alt parc acolo jos, exact ca al nostru, dar întors pe dos.\n\n{friend2} a zâmbit și a scos din buzunar un băț mic pe care îl folosise ca să deseneze în nisip mai devreme. Glimsi a luat un băț mai lung și împreună au început să exploreze. Au hotărât să facă o hartă a acestei lumi răsturnate înainte ca soarele să usuce totul. {friend1} a găsit câteva pietricele colorate pe margine și le-a așezat ca marcaje.\n\n[{friend2}] Să începem de la marginea de nord. Acolo văd un copac mare care se oglindește perfect. Hai să-l desenăm pe hartă.\n\nGlimsi a trasat cu bățul o linie curbată în noroiul de lângă băltoacă, arătând unde începea lumea inversată. Apoi a marcat copacul cu un cerc mic. {friend1} a adăugat o linie pentru poteca ce se vedea răsturnată și a numit-o Cărarea Norilor. {friend2} a observat o frunză galbenă care plutea încet pe suprafață și a spus că în lumea de jos era ca un balon care zbura.\n\n[Glimsi] Uite, lângă frunza aia e o piatră mare care arată ca un munte. Să punem un triunghi pe hartă ca să ne amintim.\n\n[{friend1}] Da, și acolo unde se vede iarba lungă răsturnată, cred că e o pădure mică. Să desenăm linii ondulate.\n\nAu continuat așa, pas cu pas, în jurul bălții. Glimsi a mers cu grijă ca să nu calce în apă și să nu strice imaginea. La un moment dat, o adiere ușoară a făcut apa să tremure puțin și lumea răsturnată s-a mișcat. Glimsi s-a oprit și a așteptat să se liniștească din nou. Apoi au adăugat pe hartă un petic de cer albastru și câteva flori care se oglindeau ca niște stele colorate.\n\n[{friend2}] Cred că am găsit și un pod mic de la o creangă căzută. În lumea de jos arată ca un pod peste un râu de aer.\n\n[Glimsi] Să-l marcăm cu o linie dreaptă. Acum harta noastră arată aproape completă. Am pus totul: copacii, poteca, muntele, pădurea și florile.\n\nSoarele strălucea tot mai tare și băltoaca începea să se micșoreze încet. Marginile ei se retrăgeau, iar imaginea lumii răsturnate devenea mai puțin clară. Glimsi, {friend1} și {friend2} s-au așezat pe iarbă lângă harta lor desenată în noroi și au privit cum ultimele picături se evaporau. Au vorbit despre tot ce descoperiseră și au râs când și-au amintit cum arăta totul inversat.\n\n[{friend1}] Data viitoare când plouă, să venim iar să vedem dacă lumea de jos se întoarce.\n\n[{friend2}] Da, și o să aducem mai multe bețe ca să facem harta și mai mare.\n\n[Glimsi] Mi-a plăcut tare mult să explorăm împreună. Acum știu că și o băltoacă obișnuită poate ascunde o lume întreagă dacă știi să te uiți bine.\n\n{glimsi,friend1,friend2:Cei trei prieteni|Cele trei prietene} au strâns bețele și pietricelele și au plecat spre casă, cu picioarele puțin ude și inimile pline de bucurie. Harta lor din noroi rămânea acolo, ca o amintire a aventurii, până când vântul și iarba aveau s-o șteargă încet. Glimsi s-a uitat înapoi o dată și a zâmbit, știind că parcul păstra mereu surprize frumoase după ploaie.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Luca",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "lˈukə",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Daria",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "dˈɑɹiə",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "Ce au descoperit Glimsi, {friend1} și {friend2} în cea mai mare băltoacă?",
+            "answers": [
+              "O lume răsturnată",
+              "Pești colorați",
+              "O comoară ascunsă"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "{glimsi,friend1,friend2:Ei|Ele} au văzut o lume întreagă răsturnată în băltoacă."
+          },
+          {
+            "id": "q2",
+            "question": "Cu ce au făcut harta lumii răsturnate?",
+            "answers": [
+              "Cu creioane colorate",
+              "Cu bețe și pietricele",
+              "Cu frunze uscate"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Au folosit bețe pentru a desena și pietricele ca marcaje."
+          },
+          {
+            "id": "q3",
+            "question": "Ce s-a întâmplat cu băltoaca la finalul aventurii?",
+            "answers": [
+              "A devenit și mai mare",
+              "A început să se usuce",
+              "A înghețat"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Soarele a făcut ca băltoaca să se micșoreze și să se usuce încet."
+          }
+        ],
+        "endingState": {
+          "location": "park",
+          "heroState": "happy and content after exploring",
+          "castPresent": [
+            "Glimsi",
+            "{friend1}",
+            "{friend2}"
+          ],
+          "completedActivity": "mapping the upside-down world in the puddle",
+          "importantObjects": [
+            "biggest puddle",
+            "map drawn in mud",
+            "sticks and pebbles"
+          ],
+          "openThreads": [
+            "returning after next rain to explore again"
+          ],
+          "endingImage": "Glimsi, {friend1}, and {friend2} sitting by the drying puddle with their mud map"
+        },
+        "askGlimsi": [
+          {
+            "question": "Ce am văzut în băltoaca cea mare?",
+            "answer": "O lume întreagă răsturnată, cu copaci care creșteau în jos și nori care pluteau pe fund."
+          },
+          {
+            "question": "Unde am desenat harta?",
+            "answer": "În noroiul de lângă băltoacă, cu niște bețe. {friend1} a pus pietricele colorate ca marcaje."
+          },
+          {
+            "question": "Ce era Cărarea Norilor?",
+            "answer": "Așa a numit {friend1} poteca pe care o vedeam răsturnată în apă."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Bianca",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "biˈɑŋkə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Rareș",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɹˈɑɹɛʃ",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      },
+      {
+        "id": "free-grandpas-secret-recipe-ro",
+        "emoji": "🥞",
+        "title": "Rețeta secretă a bunicului",
+        "scenario": "Într-o dimineață însorită de duminică, Glimsi stătea în bucătăria caldă a casei bunicilor. Mirosul de cafea și pâine prăjită plutea prin aer. Astăzi era ziua cea mare: Glimsi era {glimsi:responsabil|responsabilă} pentru clătitele de duminică pentru prima dată. Bunicul îi dăduse o rețetă scrisă de mână, cu litere tremurate. {glimsi:El|Ea} o ținea cu grijă în mână și zâmbea {glimsi:emoționat|emoționată}.",
+        "prompt": "Glimsi is in charge of the Sunday pancakes for the first time, but the last ingredient on Grandpa's handwritten recipe card is smudged, so she and two friends have to work out what is missing.",
+        "fullText": "Într-o dimineață însorită de duminică, Glimsi stătea în bucătăria caldă a casei bunicilor. Mirosul de cafea și pâine prăjită plutea prin aer. Astăzi era ziua cea mare: Glimsi era {glimsi:responsabil|responsabilă} pentru clătitele de duminică pentru prima dată. Bunicul îi dăduse o rețetă scrisă de mână, cu litere tremurate. {glimsi:El|Ea} o ținea cu grijă în mână și zâmbea {glimsi:emoționat|emoționată}.\n\n[Glimsi] Astăzi fac eu clătitele {glimsi:singur|singură}! Bunicul a spus că o să fie cele mai bune de până acum.\n\nUșa bucătăriei s-a deschis și au intrat {friend1} și {friend2}, {friend1,friend2:cei doi prieteni ai|cele două prietene ale} {glimsi:lui|ei}. {friend1,friend2:Ei|Ele} veniseră să {glimsi:îl|o} ajute, cu șorțuri legate în grabă. Masa era plină de ingrediente: făină, ouă, lapte, zahăr și unt. Glimsi a început să citească rețeta cu voce tare.\n\n[Glimsi] Mai întâi, amestecăm făina cu zahărul. Apoi adăugăm ouăle și laptele. Trebuie să batem totul bine până devine neted.\n\n[{friend1}] Eu pot să sparg ouăle. Am învățat de la mama mea cum să nu las cojile să cadă în bol.\n\n[{friend2}] Iar eu pot să măsor laptele. Hai să facem asta împreună, Glimsi.\n\nAu început să lucreze cu veselie. {friend1} a spart ouăle cu grijă, iar {friend2} a turnat laptele încet. Glimsi amesteca totul cu o lingură mare de lemn. Aluatul devenea tot mai cremos și mirosea dulce. Au încălzit tigaia și au pus untul să se topească, făcând un sfârâit ușor. Primele clătite au început să se rumenească frumos pe margini.\n\n[Glimsi] Arată bine până acum. Dar hai să vedem ultimul pas din rețeta bunicului.\n\nGlimsi a ridicat rețeta și a citit cu atenție. Totul era clar până la ultimul rând. Acolo, ultimul ingredient era șters cu o pată mare de apă. Literele se amestecaseră și nu se mai putea citi nimic. Glimsi s-a oprit și a privit hârtia cu sprâncenele ridicate.\n\n[Glimsi] Oh, nu! Ultimul ingredient este șters complet. Rețeta spune doar un cuvânt neclar la sfârșit. Ce ar putea fi? Fără el, clătitele nu vor fi perfecte.\n\n[{friend1}] Să vedem. Poate este vanilie? Bunicul meu pune mereu vanilie în deserturi.\n\n[{friend2}] Sau poate scorțișoară? Miroase așa de frumos când o pui în aluat.\n\nGlimsi a pus rețeta pe masă și s-a gândit un moment. Apoi a zâmbit și a propus să caute indicii. Au verificat dulapurile din bucătărie împreună. Au mirosit sticluțele una câte una. Glimsi a deschis o sticlă mică și a simțit un miros dulce și familiar.\n\n[Glimsi] Acesta miroase ca ceva ce bunicul folosește mereu duminica. Cred că este esență de lămâie. Am văzut cum stropește puțin în aluat când face clătite.\n\n[{friend1}] Da, pare corect. Hai să punem doar o picătură mică și să vedem cum iese.\n\n[{friend2}] Eu sunt de acord. Bunicul ar fi mândru de noi că am ghicit împreună.\n\nGlimsi a adăugat cu grijă trei picături de esență de lămâie în aluat. Apoi au amestecat din nou. Au turnat aluatul în tigaie și au așteptat {glimsi,friend1,friend2:răbdători|răbdătoare}. Clătitele au început să se umfle ușor și să capete o culoare aurie. Mirosul de lămâie proaspătă s-a răspândit în toată bucătăria, făcând totul să pară și mai special. Au întors clătitele cu o spatulă și le-au așezat pe o farfurie mare.\n\n[Glimsi] Gata! Am rezolvat misterul ingredientului lipsă. Acum putem servi clătitele.\n\nAu așezat farfuria pe masă și au turnat sirop dulce peste clătite. Bunicul a intrat în bucătărie tocmai la timp, atras de miros. El a gustat una și a zâmbit larg. Glimsi s-a așezat lângă prieteni, simțindu-se {glimsi:mândru și fericit|mândră și fericită}. Soarele intra pe fereastră și lumina totul cu o lumină caldă. Au mâncat împreună, râzând de aventura lor cu rețeta ștersă. Clătitele erau pufoase, dulci și cu un gust perfect de lămâie. Duminica aceasta a rămas una specială, plină de prietenie și descoperiri mici.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Matei",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "mɑtˈA",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Bianca",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "biˈɑŋkə",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "Cine era {glimsi:responsabil|responsabilă} pentru clătitele de duminică pentru prima dată?",
+            "answers": [
+              "Glimsi",
+              "{friend1}",
+              "{friend2}"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Glimsi era {glimsi:cel|cea} care pregătea clătitele {glimsi:singur|singură} pentru prima oară."
+          },
+          {
+            "id": "q2",
+            "question": "Ce s-a întâmplat cu ultimul ingredient din rețeta bunicului?",
+            "answers": [
+              "Era șters cu o pată de apă",
+              "Era uitat acasă",
+              "Era prea scump"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "Ultimul ingredient era șters complet cu o pată de apă pe rețetă."
+          },
+          {
+            "id": "q3",
+            "question": "Ce ingredient au ghicit că lipsește din rețetă?",
+            "answers": [
+              "Esență de lămâie",
+              "Ciocolată",
+              "Miere"
+            ],
+            "correctAnswerIndex": 0,
+            "explanation": "{glimsi,friend1,friend2:Ei|Ele} au ghicit că era esența de lămâie după ce au mirosit sticluțele."
+          }
+        ],
+        "endingState": {
+          "location": "bucătăria casei bunicilor",
+          "heroState": "{glimsi:mândru și fericit|mândră și fericită} după ce a făcut clătitele perfecte",
+          "castPresent": [
+            "Glimsi",
+            "{friend1}",
+            "{friend2}"
+          ],
+          "completedActivity": "a făcut clătitele de duminică rezolvând misterul ingredientului smuls",
+          "importantObjects": [
+            "rețeta scrisă de mână a bunicului",
+            "esența de lămâie",
+            "clătitele pufoase"
+          ],
+          "openThreads": [],
+          "endingImage": "Glimsi și {friend1,friend2:prietenii|prietenele} {glimsi:lui|ei} zâmbind la masă cu farfurii de clătite"
+        },
+        "askGlimsi": [
+          {
+            "question": "De ce nu puteam citi rețeta?",
+            "answer": "Ultimul ingredient era șters de o pată mare de apă, iar literele se amestecaseră."
+          },
+          {
+            "question": "Care era ingredientul secret?",
+            "answer": "Esența de lămâie! Am mirosit sticluțele din dulap și am recunoscut mirosul de duminică al bunicului."
+          },
+          {
+            "question": "Câte picături am pus în aluat?",
+            "answer": "Trei picături de esență de lămâie, puse cu grijă, apoi am amestecat din nou."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Miruna",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "miɹˈunə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Vlad",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "vlˈɑd",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      },
+      {
+        "id": "free-the-lost-sock-mystery-ro",
+        "emoji": "🧦",
+        "title": "Misterul ciorapului pierdut",
+        "scenario": "Într-o dimineață însorită, Glimsi stătea în camera {glimsi:lui|ei} plină de jucării și se pregătea să se îmbrace. {glimsi:El|Ea} voia să poarte perechea {glimsi:lui|ei} preferată de ciorapi cu dungi colorate, roșii și albastre, care {glimsi:îl|o} făceau să se simtă {glimsi:vesel|veselă}. Dar când a căutat în sertar, a găsit doar un singur ciorap. Celălalt dispăruse complet. Glimsi a hotărât că va fi detectiv și va rezolva misterul.",
+        "prompt": "One striped sock has vanished, so Glimsi turns detective and follows the clues through the whole house, questioning everyone she meets along the way.",
+        "fullText": "Într-o dimineață însorită, Glimsi stătea în camera {glimsi:lui|ei} plină de jucării și se pregătea să se îmbrace. {glimsi:El|Ea} voia să poarte perechea {glimsi:lui|ei} preferată de ciorapi cu dungi colorate, roșii și albastre, care {glimsi:îl|o} făceau să se simtă {glimsi:vesel|veselă}. Dar când a căutat în sertar, a găsit doar un singur ciorap. Celălalt dispăruse complet. Glimsi a hotărât că va fi detectiv și va rezolva misterul.\n\n[Glimsi] Trebuie să găsesc ciorapul meu cu dungi. Voi urma indiciile prin toată casa și voi întreba pe toată lumea.\n\nMai întâi, Glimsi a privit cu atenție pe podea și a observat niște fire mici de lână roșie care duceau spre hol. {glimsi:El|Ea} le-a urmat cu grijă, pas cu pas, până a ajuns în bucătărie. Acolo {friend1:l-a întâlnit|a întâlnit-o} pe {friend1}, care stătea la masă și mânca un măr crocant.\n\n[Glimsi] {friend1}, ai văzut cumva ciorapul meu cu dungi roșii și albastre? A dispărut din sertar și am găsit fire de lână pe jos.\n\n[{friend1}] Nu l-am văzut, Glimsi. Dar am auzit un zgomot mic azi-dimineață, ca un foșnet lângă canapea. Poate că acolo e o pistă.\n\nGlimsi i-a mulțumit {friend1:lui Matei|Sofiei} și a continuat să urmeze indiciile. Firele de lână duceau acum spre living. {glimsi:El|Ea} s-a strecurat pe sub masă, a verificat sub pernele canapelei și a descoperit o mică gaură în covor unde se prinsese ceva. Acolo a găsit un alt fir, de data asta albastru. În timp ce căuta, a apărut {friend2}, care aranja florile într-o vază.\n\n[Glimsi] {friend2}, tu ai luat ciorapul meu cu dungi? Am urmat firele de lână prin toată casa și acum sunt aici.\n\n[{friend2}] Nu, Glimsi, dar am văzut ceva ciudat mai devreme. Pisica vecinului s-a strecurat pe fereastra deschisă și s-a jucat cu ceva colorat. Poate că l-a dus în camera de joacă.\n\nGlimsi a simțit o mică emoție de surpriză, dar s-a hotărât să continue investigația. {glimsi:El|Ea} a mers în camera de joacă, unde jucăriile erau împrăștiate peste tot. A ridicat păpușile, a deschis cutia cu cuburi și a căutat în spatele raftului cu cărți. Deodată, a auzit un mic zgomot și a văzut capătul unui ciorap ieșind de sub o pernă mare. Glimsi a tras cu grijă și a scos ciorapul {glimsi:lui|ei} cu dungi, puțin mototolit, dar întreg.\n\n[Glimsi] În sfârșit l-am găsit. Cred că pisica l-a luat ca să se joace cu el și l-a lăsat aici. Mulțumesc pentru indicii, {friend1} și {friend2}.\n\n{friend1} și {friend2} au venit să vadă ce s-a întâmplat. {glimsi,friend1,friend2:Toți|Toate} trei au râs ușor când au văzut cât de departe ajunsese ciorapul. Glimsi l-a netezit cu mâinile și l-a pus pe piciorul {glimsi:lui|ei}. Acum perechea era din nou împreună. {glimsi:El|Ea} s-a simțit {glimsi:fericit|fericită} că a rezolvat misterul ca un adevărat detectiv.\n\n[{friend1}] Ești {glimsi:un detectiv grozav|o detectivă grozavă}, Glimsi. Data viitoare o să te ajutăm de la început.\n\n[{friend2}] Da, și poate că vom ține fereastra închisă ca pisicile să nu mai intre cu jucării.\n\nGlimsi a zâmbit și s-a așezat pe covor cu {friend1,friend2:cei doi prieteni|cele două prietene}. Casa era plină de râsete ușoare și totul se simțea cald și sigur. {glimsi:El|Ea} purta acum ambii ciorapi cu dungi și se simțea gata pentru o zi plină de aventuri mici și vesele. Misterul fusese rezolvat și totul se terminase cu bine.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Matei",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "mɑtˈA",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Bianca",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "biˈɑŋkə",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "Ce culoare aveau dungile ciorapului lui Glimsi?",
+            "answers": [
+              "Roșii și verzi",
+              "Roșii și albastre",
+              "Albastre și galbene"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Ciorapul avea dungi roșii și albastre, așa cum a spus Glimsi la început."
+          },
+          {
+            "id": "q2",
+            "question": "Ce a auzit {friend1}, care i-a dat o pistă lui Glimsi?",
+            "answers": [
+              "Un măr pe masă",
+              "Un zgomot mic lângă canapea",
+              "O floare în vază"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "{friend1} a auzit un zgomot mic lângă canapea și i-a spus lui Glimsi."
+          },
+          {
+            "id": "q3",
+            "question": "Unde a găsit Glimsi ciorapul pierdut?",
+            "answers": [
+              "Sub masă în bucătărie",
+              "Sub o pernă în camera de joacă",
+              "În sertar lângă fereastră"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "Glimsi a găsit ciorapul sub o pernă mare în camera de joacă."
+          }
+        ],
+        "endingState": {
+          "location": "camera de joacă",
+          "heroState": "{glimsi:fericit|fericită} și cu ambii ciorapi purtați",
+          "castPresent": [
+            "Glimsi",
+            "{friend1}",
+            "{friend2}"
+          ],
+          "completedActivity": "a găsit ciorapul pierdut urmărind indiciile și întrebând pe toată lumea",
+          "importantObjects": [
+            "ciorapul cu dungi"
+          ],
+          "openThreads": [],
+          "endingImage": "Glimsi zâmbind cu ciorapii {glimsi:lui|ei} pe picioare, alături de {friend1} și {friend2} în camera de joacă"
+        },
+        "askGlimsi": [
+          {
+            "question": "Unde era ciorapul meu?",
+            "answer": "În camera de joacă, sub o pernă mare. Pisica vecinului îl luase ca să se joace cu el."
+          },
+          {
+            "question": "Ce indicii am urmat?",
+            "answer": "Niște fire mici de lână roșie și apoi unul albastru, care duceau prin toată casa."
+          },
+          {
+            "question": "Cine a văzut pisica?",
+            "answer": "{friend2}. A văzut pisica vecinului strecurându-se pe fereastra deschisă și jucându-se cu ceva colorat."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Sofia",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "sˈOfiə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Luca",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "lˈukə",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      },
+      {
+        "id": "free-the-sleepy-lighthouse-ro",
+        "emoji": "🌊",
+        "title": "Farul somnoros",
+        "scenario": "Într-o seară liniștită, pe o stâncă înaltă lângă mare, se afla un far mic și alb. Farul se numea {friend1} și era {friend1:obosit|obosită} de atâta veghe. De ani de zile, {friend1:el|ea} își aprindea lumina puternică noaptea târziu, ca să arate drumul bărcilor spre casă. Dar în seara aceasta, {friend1} simțea că pleoapele {friend1:lui|ei} de sticlă sunt grele. {friend2}, {friend2:prietenul|prietena} {friend1:lui|ei}, stătea alături pe stâncă și privea valurile care șopteau încet.",
+        "prompt": "A little lighthouse is tired of shining all night, until Glimsi sits with it and they count the boats it has quietly guided safely home.",
+        "fullText": "Într-o seară liniștită, pe o stâncă înaltă lângă mare, se afla un far mic și alb. Farul se numea {friend1} și era {friend1:obosit|obosită} de atâta veghe. De ani de zile, {friend1:el|ea} își aprindea lumina puternică noaptea târziu, ca să arate drumul bărcilor spre casă. Dar în seara aceasta, {friend1} simțea că pleoapele {friend1:lui|ei} de sticlă sunt grele. {friend2}, {friend2:prietenul|prietena} {friend1:lui|ei}, stătea alături pe stâncă și privea valurile care șopteau încet.\n\n[{friend2}] {friend1}, de ce ești așa de {friend1:tăcut|tăcută} astă-seară? De obicei, lumina ta strălucește vesel.\n\n[{friend1}] Sunt {friend1:obosit|obosită}, {friend2}. Strălucesc toată noaptea și mă simt atât de {friend1:singur|singură}. Uneori mi-aș dori să pot dormi ca toți ceilalți.\n\nGlimsi se apropie încet pe cărarea pietroasă, cu o pătură moale în brațe. {glimsi:El|Ea} auzise șoapta mării și venise să vadă ce se întâmplă. Valurile loveau ușor stânca, iar aerul era plin de mirosul sărat de alge. Glimsi se așeză lângă far, cu picioarele atârnând peste margine.\n\n[Glimsi] Bună, {friend1}. Am auzit că ești {friend1:obosit|obosită} de atâta strălucit. Pot să stau cu tine puțin?\n\n[{friend1}] Da, Glimsi, te rog. Lumina mea e aprinsă, dar inima mea vrea să se odihnească. Mă întreb câte bărci am ghidat eu acasă de-a lungul timpului.\n\nGlimsi își trase pătura peste genunchi și se cuibări lângă baza farului. {glimsi:El|Ea} privea spre orizontul întunecat, unde stelele începeau să apară una câte una. {friend2} se așeză și {friend2:el|ea} mai aproape, iar {glimsi,friend1,friend2:cei trei|cele trei} începură să vorbească încet, ca și cum ar fi spus o poveste de culcare.\n\n[{friend2}] Hai să numărăm împreună bărcile pe care le-ai ajutat tu, {friend1}. Poate asta te va face să te simți mai bine.\n\n[Glimsi] Da, să începem. Îmi amintesc de o barcă roșie cu pânze albe care a venit acum o lună. Tu ai luminat drumul ei când ceața era groasă.\n\n[{friend1}] Așa este. Aceea a fost prima. Apoi a venit o barcă de pescari cu lanterne mici. Am clipit de trei ori ca să le spun că drumul e liber.\n\n{glimsi,friend1,friend2:Ei|Ele} continuară să numere. Glimsi își aminti de o barcă mare cu o familie care cânta cântece pe punte. {friend1} povesti despre o barcă mică de lemn care aproape se pierduse, dar lumina {friend1:lui|ei} o adusese la mal. {friend2} adăugă amintiri despre bărcile care aduceau fructe și pâine din alte locuri. Numărul creștea încet, ca niște valuri care se adună.\n\n[Glimsi] Acum am ajuns la optsprezece. Tu ai făcut asta, {friend1}. Toate bărcile astea sunt acasă acum, datorită luminii tale blânde.\n\n[{friend1}] Mulțumesc, Glimsi. Când numărăm împreună, oboseala mea pare mai mică. Poate că strălucitul meu nu e atât de singur pe cât credeam.\n\nMarea devenise și mai calmă. Valurile șopteau ca o melodie de leagăn. Glimsi își sprijini capul de far și simți cum lumina {friend1:lui|ei} pulsează mai încet, ca o inimă care se liniștește. {friend2} aduse o ceașcă imaginară de ceai cald și {glimsi,friend1,friend2:toți|toate} trei râseră încet de ideea asta.\n\n[{friend2}] Uite, {friend1}, acum ești ca {friend1:un prieten|o prietenă} care spune noapte bună tuturor bărcilor. Ele știu că tu ești acolo.\n\n[{friend1}] Da, și cu voi {glimsi,friend2:doi|două} lângă mine, noaptea pare mai scurtă. Mulțumesc că ați venit să numărați cu mine.\n\nGlimsi continuă să stea acolo, mângâind ușor metalul rece al farului. {glimsi,friend1,friend2:Ei|Ele} numărară încă două bărci, una cu steaguri colorate și alta cu un câine care lătra vesel de la bord. Numărul ajunse la douăzeci. Farul simțea acum o căldură interioară, deși lumina {friend1:lui|ei} rămânea constantă și blândă. Cerul se umpluse de stele, iar marea era ca o pătură mare și întunecată.\n\n[Glimsi] Toate bărcile sunt acum în porturi sigure. Tu le-ai ghidat cu grijă, {friend1}. Poți să strălucești mai liniștit acum.\n\n[{friend1}] Mă simt mult mai {friend1:odihnit|odihnită}. Lumina mea va continua, dar acum știu că nu sunt {friend1:singur|singură}. Noapte bună, dragi prieteni.\n\nGlimsi zâmbi și rămase acolo până când respirația mării deveni ritmul unui somn profund. Farul strălucea mai departe, dar cu o lumină care părea acum plină de mulțumire. {friend2} și Glimsi se ridicară încet, lăsând farul să vegheze în pace. {glimsi,friend2:Ei|Ele} coborâră cărarea, știind că totul era bine. Marea șoptea mai departe, iar stelele vegheau de sus, ca niște luminițe prietenoase.",
+        "castProfiles": [
+          {
+            "name": "Glimsi",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "ɡlˈɪmsi",
+            "voiceSlot": "glimsi"
+          },
+          {
+            "name": "Vlad",
+            "gender": "male",
+            "pronouns": "he/him",
+            "pronunciation": "vlˈɑd",
+            "voiceSlot": "friend1"
+          },
+          {
+            "name": "Sofia",
+            "gender": "female",
+            "pronouns": "she/her",
+            "pronunciation": "sˈOfiə",
+            "voiceSlot": "friend2"
+          }
+        ],
+        "quiz": [
+          {
+            "id": "q1",
+            "question": "Cine era obosit de strălucit toată noaptea?",
+            "answers": [
+              "Glimsi",
+              "{friend1}",
+              "{friend2}"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "{friend1} era farul obosit care strălucea noaptea."
+          },
+          {
+            "id": "q2",
+            "question": "Ce au făcut Glimsi, {friend1} și {friend2} împreună?",
+            "answers": [
+              "Au cântat cântece",
+              "Au numărat bărcile",
+              "Au alergat pe plajă"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "{glimsi,friend1,friend2:Ei|Ele} au numărat bărcile pe care farul le ghidase acasă."
+          },
+          {
+            "id": "q3",
+            "question": "Câte bărci au numărat până la final?",
+            "answers": [
+              "Cincisprezece",
+              "Douăzeci",
+              "Zece"
+            ],
+            "correctAnswerIndex": 1,
+            "explanation": "{glimsi,friend1,friend2:Ei|Ele} au numărat douăzeci de bărci ghidate de far."
+          }
+        ],
+        "endingState": {
+          "location": "stânca lângă mare",
+          "heroState": "Glimsi se simte {glimsi:calm și mulțumit|calmă și mulțumită} după ce a stat cu farul",
+          "castPresent": [
+            "Glimsi",
+            "{friend1}",
+            "{friend2}"
+          ],
+          "completedActivity": "a numărat bărcile ghidate de far",
+          "importantObjects": [
+            "pătură moale",
+            "lumină de far"
+          ],
+          "openThreads": [],
+          "endingImage": "Glimsi stând lângă farul care strălucește blând sub stele"
+        },
+        "askGlimsi": [
+          {
+            "question": "De ce era farul obosit?",
+            "answer": "{friend1} strălucea toată noaptea ca să arate drumul bărcilor și se simțea {friend1:singur|singură}."
+          },
+          {
+            "question": "Câte bărci am numărat împreună?",
+            "answer": "Douăzeci de bărci, toate ajunse acasă datorită luminii {friend1:lui Vlad|Dariei}."
+          },
+          {
+            "question": "Ce am adus cu mine la far?",
+            "answer": "O pătură moale. Mi-am tras-o peste genunchi și am stat lângă {friend1}."
+          }
+        ],
+        "castVariants": {
+          "glimsi": {
+            "male": {
+              "name": "Glimsi",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "ɡlˈɪmsi",
+              "voiceSlot": "glimsi"
+            }
+          },
+          "friend1": {
+            "female": {
+              "name": "Daria",
+              "gender": "female",
+              "pronouns": "she/her",
+              "pronunciation": "dˈɑɹiə",
+              "voiceSlot": "friend1"
+            }
+          },
+          "friend2": {
+            "male": {
+              "name": "Toma",
+              "gender": "male",
+              "pronouns": "he/him",
+              "pronunciation": "tˈOmə",
+              "voiceSlot": "friend2"
+            }
+          }
+        }
+      }
+    ]
   }
 }
