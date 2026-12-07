@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "tips": [
     {
       "icon": "🎵",
@@ -48,7 +48,7 @@
       "title": "Quiz bonus",
       "message": "A perfect morning quiz makes those stories' stickers sparkle.",
       "titleRo": "Bonus la test",
-      "messageRo": "Un test perfect face să sclipească abțibildurile acelor povești."
+      "messageRo": "Un test perfect face să sclipească stickerele acelor povești."
     },
     {
       "icon": "dice.fill",
@@ -88,9 +88,9 @@
     {
       "icon": "square.grid.2x2.fill",
       "title": "Story worlds",
-      "message": "Each world has its own curated seeds, mood, artwork, and narrator voice.",
+      "message": "Each world has its own curated seeds, mood, artwork and music.",
       "titleRo": "Lumi de povești",
-      "messageRo": "Fiecare lume are poveștile, starea, ilustrațiile și vocea ei."
+      "messageRo": "Fiecare lume are ideile, atmosfera, ilustrațiile și muzica ei."
     },
     {
       "icon": "list.bullet.rectangle.fill",
@@ -104,27 +104,27 @@
       "title": "Listening streak",
       "message": "A finished story a day keeps the streak. Three days unlock rare stickers.",
       "titleRo": "Seria de povești",
-      "messageRo": "O poveste terminată pe zi ține seria. Trei zile aduc abțibilduri rare."
+      "messageRo": "O poveste terminată pe zi ține seria. Trei zile aduc stickere rare."
     },
     {
       "icon": "star.fill",
       "title": "Stickers",
       "message": "Every finished story earns a sticker in the weekly sticker album.",
-      "titleRo": "Abțibilduri",
-      "messageRo": "Fiecare poveste terminată aduce un abțibild în albumul săptămânii."
+      "titleRo": "Stickere",
+      "messageRo": "Fiecare poveste terminată aduce un sticker în albumul săptămânii."
     },
     {
       "icon": "sparkles",
       "title": "Rare stickers",
       "message": "After a three-day listening streak, new stickers become rare.",
-      "titleRo": "Abțibilduri rare",
-      "messageRo": "După trei zile la rând cu povești, abțibildurile noi devin rare."
+      "titleRo": "Stickere rare",
+      "messageRo": "După trei zile la rând cu povești, stickerele noi devin rare."
     },
     {
       "icon": "diamond.fill",
       "title": "Diamond stickers",
       "message": "Hear every story in a world within a week to earn its diamond.",
-      "titleRo": "Abțibilduri diamant",
+      "titleRo": "Stickere diamant",
       "messageRo": "Ascultă toate poveștile unei lumi într-o săptămână: primești diamantul."
     },
     {
@@ -139,7 +139,7 @@
       "title": "Your week",
       "message": "See stories played, listening time, rare rewards and stickers.",
       "titleRo": "Săptămâna ta",
-      "messageRo": "Vezi poveștile ascultate, timpul, premiile rare și abțibildurile."
+      "messageRo": "Vezi poveștile ascultate, timpul, premiile rare și stickerele."
     },
     {
       "icon": "clock.fill",
@@ -150,10 +150,10 @@
     },
     {
       "icon": "person.wave.2.fill",
-      "title": "Narrator voices",
-      "message": "Setup lets you choose a narrator voice for each story world.",
-      "titleRo": "Vocile povestitorilor",
-      "messageRo": "În Setări alegi vocea povestitorului pentru fiecare lume."
+      "title": "One narrator",
+      "message": "One narrator reads every story. Pick it in Setup, under Voice Cast.",
+      "titleRo": "Un singur povestitor",
+      "messageRo": "Un povestitor citește toate poveștile. Îl alegi la Distribuția vocilor."
     },
     {
       "icon": "eye.slash.fill",
@@ -164,24 +164,24 @@
     },
     {
       "icon": "waveform",
-      "title": "Voice cloning",
-      "message": "Record a family voice and download the cloning model to narrate with it.",
-      "titleRo": "Clonarea vocii",
-      "messageRo": "Înregistrează vocea cuiva drag și descarcă modelul de clonare."
+      "title": "Your Own Voice",
+      "message": "Record a family voice in Setup, under Your Own Voice, to narrate.",
+      "titleRo": "Vocea ta",
+      "messageRo": "Înregistrează o voce din familie în Setări, la Vocea ta."
     },
     {
       "icon": "mic.circle.fill",
       "title": "Cloned voices",
-      "message": "Record a short, clear sample, then pick that voice for any world in Setup.",
+      "message": "Record a short, clear sample, then pick that voice in Voice Cast.",
       "titleRo": "Voci clonate",
-      "messageRo": "Înregistrează o mostră scurtă și clară, apoi alege vocea în Setări."
+      "messageRo": "Înregistrează un fragment scurt și clar, apoi alege vocea în Setări."
     },
     {
       "icon": "arrow.down.circle.fill",
-      "title": "Cloning model",
-      "message": "Cloning needs one larger download; the standard voices work without it.",
-      "titleRo": "Modelul de clonare",
-      "messageRo": "Clonarea cere o descărcare mai mare; vocile obișnuite merg și fără ea."
+      "title": "Voices download once",
+      "message": "Voices download once, at the start. Then they work offline.",
+      "titleRo": "Vocile se descarcă o dată",
+      "messageRo": "Vocile se descarcă o singură dată, la început. Apoi merg fără internet."
     },
     {
       "icon": "🫧",
@@ -251,7 +251,7 @@
       "title": "Stop or finish",
       "message": "Stop ends a story early. Stickers come from listening to the end.",
       "titleRo": "Stop sau final",
-      "messageRo": "Stop încheie povestea mai devreme. Abțibildurile vin doar la final."
+      "messageRo": "Stop încheie povestea mai devreme. Stickerele vin doar la final."
     },
     {
       "icon": "🔒",
@@ -270,9 +270,9 @@
     {
       "icon": "📖",
       "title": "Series in Books",
-      "message": "Sequels stay together in Books. Use … on a story to rename it.",
+      "message": "A series is one card in Books. Play all reads every part in a row.",
       "titleRo": "Serii în Cărți",
-      "messageRo": "Continuările stau împreună în Cărți. Folosește … ca să redenumești."
+      "messageRo": "O serie e un singur card în Cărți. Ascultă tot citește părțile la rând."
     },
     {
       "icon": "🚩",
@@ -287,6 +287,69 @@
       "message": "Set App Language to Română for Romanian stories and voices.",
       "titleRo": "Engleză",
       "messageRo": "Alege English la Limba aplicației pentru povești și voci în engleză."
+    },
+    {
+      "icon": "🗺️",
+      "title": "Glimsi's world",
+      "message": "Glimsi remembers friends, places and treasures: see the Glimsi tab.",
+      "titleRo": "Lumea lui Glimsi",
+      "messageRo": "Glimsi ține minte prieteni, locuri și comori. Le vezi în fila Glimsi."
+    },
+    {
+      "icon": "📍",
+      "title": "Map places",
+      "message": "Tap a place on Glimsi's map to see who was there and its stories.",
+      "titleRo": "Locuri pe hartă",
+      "messageRo": "Atinge un loc pe hartă ca să vezi cine a fost acolo și poveștile lui."
+    },
+    {
+      "icon": "💬",
+      "title": "Ask Glimsi",
+      "message": "At a story's end, the questions are read aloud. Tap one for the answer.",
+      "titleRo": "Întrebări pentru Glimsi",
+      "messageRo": "La final, întrebările se citesc cu voce tare. Atinge una ca să afli."
+    },
+    {
+      "icon": "📔",
+      "title": "Glimsi's diary",
+      "message": "Every story adds a line to Glimsi's diary, in the Glimsi tab.",
+      "titleRo": "Jurnalul lui Glimsi",
+      "messageRo": "Fiecare poveste adaugă un rând în jurnalul lui Glimsi, în fila Glimsi."
+    },
+    {
+      "icon": "💡",
+      "title": "Quiz hints",
+      "message": "Stuck on a quiz question? Wait a moment and a little hint appears.",
+      "titleRo": "Indicii la quiz",
+      "messageRo": "Nu știi răspunsul? Așteaptă puțin și apare un mic indiciu."
+    },
+    {
+      "icon": "📤",
+      "title": "Share a voice",
+      "message": "Send a cloned voice to family: tap its share button in Your Own Voice.",
+      "titleRo": "Trimite o voce",
+      "messageRo": "Trimite o voce clonată familiei: atinge butonul de trimitere la Vocea ta."
+    },
+    {
+      "icon": "🖼️",
+      "title": "Story covers",
+      "message": "Every story gets its own cover in Books and on the lock screen.",
+      "titleRo": "Coperți de povești",
+      "messageRo": "Fiecare poveste are coperta ei în Cărți și pe ecranul blocat."
+    },
+    {
+      "icon": "🎶",
+      "title": "Music that fits",
+      "message": "Custom and Surprise stories pick music that fits the idea.",
+      "titleRo": "Muzică potrivită",
+      "messageRo": "Poveștile tale și cele Surpriză aleg muzica potrivită ideii."
+    },
+    {
+      "icon": "🎶",
+      "title": "App music",
+      "message": "Soft tunes for each part of the day. Turn them off in Setup.",
+      "titleRo": "Muzica aplicației",
+      "messageRo": "Melodii line pentru fiecare parte a zilei. Le oprești din Setări."
     }
   ]
 }
