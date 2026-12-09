@@ -1,5 +1,9 @@
 {
   "version": 1,
+  "stress_list": {
+    "file": "ro_stress.json",
+    "about": "Stress for every Romanian word form (dexonline). Use it under these words and rules: words and rules here win."
+  },
   "words": {
     "glimsi": "ˈɡlimsi",
     "matei": "maˈtej",
