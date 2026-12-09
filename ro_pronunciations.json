@@ -53,7 +53,7 @@
     },
     {
       "id": "ori-compounds",
-      "about": "A word made of ori- + a pronoun or adverb (oricare, oricărui, oricât, oricând, oriunde, oricine, oricum) is said as ori + that word, with that word's own stress: ori-CĂ-rui, ori-UN-de, not o-RI-cărui. Orice keeps its own stress (O-ri-ce). Words in 'words' win. 2026-12-09.",
+      "about": "A word made of ori- + a pronoun or adverb (oricare, oricărui, oricât, oricând, oriunde, oricine, oricum) is said as ori + that word, with that word's own stress: ori-CĂ-rui, ori-UN-de, not o-RI-cărui. Orice is ori-CE too (owner). Words in 'words' win. 2026-12-09.",
       "prefix": "ori",
       "prefix_ipa": "ori",
       "rests": [
@@ -71,7 +71,8 @@
         "încotro",
         "cine",
         "cui",
-        "cum"
+        "cum",
+        "ce"
       ]
     }
   ]
