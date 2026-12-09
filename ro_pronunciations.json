@@ -36,5 +36,16 @@
     "paginii": "ˈpaʤinij",
     "paginile": "ˈpaʤinile",
     "paginilor": "ˈpaʤinilor"
-  }
+  },
+  "rules": [
+    {
+      "id": "short-final-i-after-st-t",
+      "about": "A word ending in a single -i after ș+t or ț (povești, mulți, cărți, ești, poți) is said without a full final i: the plural already shows in the consonant. Words ending in -ii (poveștii, copiii) are not touched. Picked by ear, 2026-12-09.",
+      "word_ends_with": [
+        "ști",
+        "ți"
+      ],
+      "ipa_strip_end": "ʲ"
+    }
+  ]
 }
