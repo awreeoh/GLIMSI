@@ -4533,6 +4533,41 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "had butterflies in {glimsi:his|her} tummy on the first day of kindergarten",
+              "growth": ""
+            },
+            {
+              "name": "{friend1}",
+              "experience": "shared blue and green crayons on the first day of kindergarten",
+              "growth": ""
+            },
+            {
+              "name": "{friend2}",
+              "experience": "had first-day butterflies too, and helped build a tall block tower",
+              "growth": ""
+            }
+          ],
+          "places": [
+            {
+              "name": "Kindergarten",
+              "note": "where Glimsi made two new friends on the first day"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Drawing of the sun and a house",
+              "owner": ""
+            },
+            {
+              "name": "Tall block tower",
+              "owner": ""
+            }
+          ]
         }
       },
       {
@@ -4660,6 +4695,37 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "let a big loud anger pass by breathing slowly when the tower fell",
+              "growth": ""
+            },
+            {
+              "name": "{friend1}",
+              "experience": "sat with Glimsi and suggested building a wide bridge together",
+              "growth": ""
+            },
+            {
+              "name": "{friend2}",
+              "experience": "taught Glimsi to breathe in like smelling a flower",
+              "growth": ""
+            }
+          ],
+          "places": [
+            {
+              "name": "Playroom",
+              "note": "where the tall tower tumbled and the storm inside passed"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Wooden blocks",
+              "owner": "Glimsi"
+            }
+          ]
         }
       },
       {
@@ -4787,6 +4853,37 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "found an upside-down park in a giant puddle",
+              "growth": ""
+            },
+            {
+              "name": "{friend1}",
+              "experience": "marked the start of the puddle map with a smooth flat stone",
+              "growth": ""
+            },
+            {
+              "name": "{friend2}",
+              "experience": "drew the map of the upside-down park in a little notebook",
+              "growth": ""
+            }
+          ],
+          "places": [
+            {
+              "name": "Park",
+              "note": "where the biggest puddle held an upside-down world"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Map of the upside-down park",
+              "owner": "{friend2}"
+            }
+          ]
         }
       },
       {
@@ -4913,6 +5010,37 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "made Grandpa's Sunday pancakes and solved the smudged recipe",
+              "growth": ""
+            },
+            {
+              "name": "{friend1}",
+              "experience": "measured the flour and tried the vanilla in a tiny test pancake",
+              "growth": ""
+            },
+            {
+              "name": "{friend2}",
+              "experience": "cracked the egg and thought the smudged word could be vanilla",
+              "growth": ""
+            }
+          ],
+          "places": [
+            {
+              "name": "Family kitchen",
+              "note": "where the friends made Grandpa's Sunday pancakes"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Grandpa's recipe card",
+              "owner": ""
+            }
+          ]
         }
       },
       {
@@ -5039,6 +5167,41 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "turned detective and found the lost striped sock on the porch broom",
+              "growth": ""
+            },
+            {
+              "name": "{friend1}",
+              "experience": "told Glimsi about something blue and stripy near the couch",
+              "growth": ""
+            },
+            {
+              "name": "{friend2}",
+              "experience": "told Glimsi about a sock near the laundry basket",
+              "growth": ""
+            }
+          ],
+          "places": [
+            {
+              "name": "Family house",
+              "note": "where threads led to the lost sock on the porch"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Striped socks",
+              "owner": "Glimsi"
+            },
+            {
+              "name": "Magnifying glass",
+              "owner": "Glimsi"
+            }
+          ]
         }
       },
       {
@@ -5162,6 +5325,41 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "kept a tired lighthouse company and counted seven boats home",
+              "growth": ""
+            },
+            {
+              "name": "{friend1}",
+              "experience": "tucked a soft blanket around Glimsi by the lighthouse",
+              "growth": ""
+            },
+            {
+              "name": "{friend2}",
+              "experience": "gathered pebbles to count the boats by the lighthouse",
+              "growth": ""
+            }
+          ],
+          "places": [
+            {
+              "name": "Lighthouse on the cliff",
+              "note": "where seven boats came safely home in one night"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Counting pebbles",
+              "owner": ""
+            },
+            {
+              "name": "Soft blanket",
+              "owner": "{friend1}"
+            }
+          ]
         }
       }
     ],
@@ -5291,6 +5489,48 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "had butterflies in {glimsi:his|her} tummy on the first day of kindergarten",
+              "growth": "",
+              "experienceRo": "a avut fluturi în burtică în prima zi de grădiniță"
+            },
+            {
+              "name": "{friend1}",
+              "experience": "brought blocks and found an animal to live in the block castle",
+              "growth": "",
+              "experienceRo": "a adus cuburi și a găsit un animal care să locuiască în castel"
+            },
+            {
+              "name": "{friend2}",
+              "experience": "was new, had butterflies too, and showed Glimsi how to color the sky",
+              "growth": "",
+              "experienceRo": "avea și {friend2:el|ea} fluturi în burtică și i-a arătat lui Glimsi cum să coloreze cerul"
+            }
+          ],
+          "places": [
+            {
+              "name": "Kindergarten",
+              "note": "where Glimsi made a new friend on the first day",
+              "nameRo": "Grădinița",
+              "noteRo": "unde Glimsi și-a făcut {friend2:un prieten nou|o prietenă nouă} în prima zi"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Drawing with a flower",
+              "owner": "Glimsi",
+              "nameRo": "Desenul cu floarea"
+            },
+            {
+              "name": "Block castle",
+              "owner": "",
+              "nameRo": "Castelul din cuburi"
+            }
+          ]
         }
       },
       {
@@ -5416,6 +5656,48 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "let the storm inside pass and built the fallen tower again",
+              "growth": "",
+              "experienceRo": "a lăsat furtuna din interior să treacă și a construit din nou turnul"
+            },
+            {
+              "name": "{friend1}",
+              "experience": "built slowly beside Glimsi until the storm inside passed",
+              "growth": "",
+              "experienceRo": "a construit încet lângă Glimsi până a trecut furtuna"
+            },
+            {
+              "name": "{friend2}",
+              "experience": "brought a soft pillow and taught Glimsi to breathe slowly",
+              "growth": "",
+              "experienceRo": "a adus o pernă moale și i-a arătat lui Glimsi cum să respire încet"
+            }
+          ],
+          "places": [
+            {
+              "name": "Glimsi's room",
+              "note": "where the tower fell and was built again",
+              "nameRo": "Camera lui Glimsi",
+              "noteRo": "unde turnul a căzut și a fost construit din nou"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Colorful wooden blocks",
+              "owner": "Glimsi",
+              "nameRo": "Cuburile colorate de lemn"
+            },
+            {
+              "name": "Soft pillow",
+              "owner": "",
+              "nameRo": "Perna moale"
+            }
+          ]
         }
       },
       {
@@ -5544,6 +5826,43 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "found an upside-down world in a giant puddle",
+              "growth": "",
+              "experienceRo": "a descoperit o lume răsturnată într-o băltoacă enormă"
+            },
+            {
+              "name": "{friend1}",
+              "experience": "marked the map with pebbles and named the Path of the Clouds",
+              "growth": "",
+              "experienceRo": "a pus pietricele pe hartă și a numit Cărarea Norilor"
+            },
+            {
+              "name": "{friend2}",
+              "experience": "spotted a little bridge in the upside-down world",
+              "growth": "",
+              "experienceRo": "a găsit un pod mic în lumea răsturnată"
+            }
+          ],
+          "places": [
+            {
+              "name": "Park",
+              "note": "where the biggest puddle held an upside-down world",
+              "nameRo": "Parcul",
+              "noteRo": "unde o băltoacă enormă ascundea o lume răsturnată"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Mud map of the upside-down world",
+              "owner": "",
+              "nameRo": "Harta din noroi a lumii răsturnate"
+            }
+          ]
         }
       },
       {
@@ -5670,6 +5989,48 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "made Grandpa's Sunday pancakes and found the missing ingredient",
+              "growth": "",
+              "experienceRo": "a făcut clătitele de duminică și a găsit ingredientul lipsă"
+            },
+            {
+              "name": "{friend1}",
+              "experience": "cracked the eggs for the Sunday pancakes",
+              "growth": "",
+              "experienceRo": "a spart cu grijă ouăle pentru clătitele de duminică"
+            },
+            {
+              "name": "{friend2}",
+              "experience": "poured the milk for the Sunday pancakes",
+              "growth": "",
+              "experienceRo": "a turnat laptele pentru clătitele de duminică"
+            }
+          ],
+          "places": [
+            {
+              "name": "Grandparents' kitchen",
+              "note": "where Glimsi made pancakes that smelled of lemon",
+              "nameRo": "Bucătăria bunicilor",
+              "noteRo": "unde Glimsi a făcut clătite cu miros de lămâie"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Grandpa's handwritten recipe",
+              "owner": "",
+              "nameRo": "Rețeta scrisă de mână a bunicului"
+            },
+            {
+              "name": "Little bottle of lemon essence",
+              "owner": "",
+              "nameRo": "Sticluța cu esență de lămâie"
+            }
+          ]
         }
       },
       {
@@ -5794,6 +6155,43 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "turned detective and found the lost striped sock under a pillow",
+              "growth": "",
+              "experienceRo": "a făcut pe {glimsi:detectivul|detectiva} și a găsit ciorapul pierdut sub o pernă"
+            },
+            {
+              "name": "{friend1}",
+              "experience": "told Glimsi about a rustling near the couch",
+              "growth": "",
+              "experienceRo": "i-a spus lui Glimsi despre un foșnet lângă canapea"
+            },
+            {
+              "name": "{friend2}",
+              "experience": "saw the neighbor's cat playing with something colorful",
+              "growth": "",
+              "experienceRo": "a văzut pisica vecinului jucându-se cu ceva colorat"
+            }
+          ],
+          "places": [
+            {
+              "name": "Toy room",
+              "note": "where the lost sock was hiding under a big pillow",
+              "nameRo": "Camera de joacă",
+              "noteRo": "unde ciorapul pierdut stătea ascuns sub o pernă mare"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Striped socks",
+              "owner": "Glimsi",
+              "nameRo": "Ciorapii cu dungi"
+            }
+          ]
         }
       },
       {
@@ -5919,6 +6317,37 @@
               "voiceSlot": "friend2"
             }
           }
+        },
+        "memory": {
+          "characters": [
+            {
+              "name": "Glimsi",
+              "experience": "kept a tired lighthouse company and counted twenty boats",
+              "growth": "",
+              "experienceRo": "a stat alături de farul obosit și a numărat douăzeci de bărci"
+            },
+            {
+              "name": "{friend2}",
+              "experience": "had the idea to count the boats the lighthouse had helped",
+              "growth": "",
+              "experienceRo": "a avut ideea să numere bărcile ajutate de far"
+            }
+          ],
+          "places": [
+            {
+              "name": "Lighthouse on the cliff",
+              "note": "where a tired lighthouse was no longer lonely",
+              "nameRo": "Farul de pe stâncă",
+              "noteRo": "unde un far obosit nu s-a mai simțit singur"
+            }
+          ],
+          "objects": [
+            {
+              "name": "Glimsi's blanket",
+              "owner": "Glimsi",
+              "nameRo": "Pătura moale"
+            }
+          ]
         }
       }
     ]
