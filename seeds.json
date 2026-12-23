@@ -3378,21 +3378,7 @@
               "nameRo": "sac roșu cu bunătăți"
             }
           ]
-        },
-        "stickerEmoji": "🛎️",
-        "diaryLine": "The jingly bell rang through the snowy street while Jack, Mia and I sang the silliest Christmas carols. Our red bag filled with apples, walnuts and pretzels from every smiling neighbour and we laughed until our tummies hurt.",
-        "continuationChoices": [
-          "Sharing the treats with family by the fire",
-          "Building a snowman with the neighbours"
-        ],
-        "choiceGrowth": [
-          "Glimsi shares treats and feels generous",
-          "Jack and Mia build together and feel creative"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi împarte bunătăți și se simte generoasă",
-          "Jack și Mia construiesc împreună și se simt creativi"
-        ]
+        }
       },
       {
         "id": "free-xmas-santa-is-coming",
@@ -3536,21 +3522,7 @@
               "nameRo": "om de zăpadă clătinat"
             }
           ]
-        },
-        "stickerEmoji": "🦌",
-        "diaryLine": "The sleigh bells rang out as our wobbly snowman stood guard and the banner fluttered in the snow. My friends and I waved together, so happy that Santa would see we were ready.",
-        "continuationChoices": [
-          "Helping Santa unload the gifts",
-          "Following the reindeer to play in the snow"
-        ],
-        "choiceGrowth": [
-          "Glimsi shares gifts with excitement",
-          "Leo and Lucy explore with the reindeer"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi împărtășește cadourile cu entuziasm",
-          "Leo și Lucy explorează cu renii"
-        ]
+        }
       },
       {
         "id": "free-xmas-santas-little-helpers",
@@ -3695,21 +3667,7 @@
               "nameRo": "insigne sclipitoare de ajutor"
             }
           ]
-        },
-        "stickerEmoji": "🧝",
-        "diaryLine": "The runaway duck zigzagged through all the glitter until we stopped it with a soft cloth and a block. My friends and I finished wrapping every present together in Santa's busy workshop.",
-        "continuationChoices": [
-          "Helping test the new toys on a snowy hill",
-          "Decorating the big Christmas tree in the workshop"
-        ],
-        "choiceGrowth": [
-          "Glimsi and friends discover how toys move in snow",
-          "Rosa takes the lead on choosing colors and lights"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi și prietenii descoperă cum se mișcă jucăriile în zăpadă",
-          "Rosa preia conducerea la alegerea culorilor și luminilor"
-        ]
+        }
       },
       {
         "id": "free-xmas-gingerbread-for-santa",
@@ -3858,21 +3816,7 @@
               "nameRo": "farfurie cu prăjituri"
             }
           ]
-        },
-        "stickerEmoji": "🍪",
-        "diaryLine": "The kitchen filled with flour clouds and spicy smells as we baked gingerbread cookies for Santa, rolling funny shapes and adding icing smiles before leaving the plate by the tree.",
-        "continuationChoices": [
-          "Santa leaves a thank-you note with a special surprise",
-          "The friends check the plate on Christmas morning"
-        ],
-        "choiceGrowth": [
-          "Glimsi feels extra excitement discovering Santa's note",
-          "Sam and Daisy learn to check surprises together"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi simte o emoție în plus descoperind biletul lui Moș Crăciun",
-          "Sam și Daisy învață să verifice surprizele împreună"
-        ]
+        }
       },
       {
         "id": "free-xmas-opening-presents",
@@ -4013,21 +3957,7 @@
               "nameRo": "cadouri făcute de mână"
             }
           ]
-        },
-        "stickerEmoji": "🎄",
-        "diaryLine": "Finding Santa's crumbs under the tree filled us with wonder, then opening the giant box of smaller boxes made us laugh until we shared the handmade gifts we had created for each other.",
-        "continuationChoices": [
-          "Building a snow fort with new presents",
-          "Baking cookies using the new kitchen tools"
-        ],
-        "choiceGrowth": [
-          "Max builds tall structures with friends",
-          "Ella mixes ingredients and shares with everyone"
-        ],
-        "choiceGrowthRo": [
-          "Max construiește structuri înalte cu prietenii",
-          "Ella amestecă ingrediente și împărtășește cu toți"
-        ]
+        }
       },
       {
         "id": "free-xmas-sled-to-grandparents",
@@ -4170,21 +4100,7 @@
               "nameRo": "Pachetul roșu care a fugit"
             }
           ]
-        },
-        "stickerEmoji": "🛷",
-        "diaryLine": "The runaway parcel led us on a snowy chase before our snowball giggles and the coziest feast at Grandma and Grandpa's. Pulling the sled together with Jack and Daisy made everything feel like the best adventure.",
-        "continuationChoices": [
-          "Building a big snow fort with the grandparents",
-          "Taking a lantern walk through the snowy woods"
-        ],
-        "choiceGrowth": [
-          "Glimsi learns to build together with family",
-          "Jack grows braver exploring at night"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi învață să construiască împreună cu familia",
-          "Jack devine mai curajos explorând noaptea"
-        ]
+        }
       }
     ],
     "ro": [
@@ -4327,21 +4243,7 @@
               "nameRo": "Sacul cu mere, nuci și covrigi"
             }
           ]
-        },
-        "stickerEmoji": "🛎️",
-        "diaryLine": "Am colindat cu Luca și Ilinca pe uliță cu clopoțelul, ne-am încurcat la cuvinte dar am râs împreună, iar sacul s-a umplut cu mere, nuci și covrigi de la vecinii zâmbitori.",
-        "continuationChoices": [
-          "Colindă cu animalele din sat",
-          "Pregătesc colaci împreună acasă"
-        ],
-        "choiceGrowth": [
-          "Glimsi learns animal sounds for new carols",
-          "Luca and Ilinca help bake and share"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi învață sunete de animale pentru colinde noi",
-          "Luca și Ilinca ajută la copt și la împărțit"
-        ]
+        }
       },
       {
         "id": "free-xmas-santa-is-coming-ro",
@@ -4480,21 +4382,7 @@
               "nameRo": "banner de bun venit"
             }
           ]
-        },
-        "stickerEmoji": "🎅",
-        "diaryLine": "Am auzit vestea că Moș Crăciun vine în seara asta și am pregătit un banner colorat, un morcov pentru reni și un om de zăpadă clătinat care stătea de pază. Am râs mult cu Vlad și Sofia în curtea înzăpezită când am auzit clopoțeii.",
-        "continuationChoices": [
-          "Sania lui Moș Crăciun aterizează în curte",
-          "Prieteni decorează bradul cu luminițe și globuri"
-        ],
-        "choiceGrowth": [
-          "Glimsi becomes even more excited seeing Santa land",
-          "Vlad and Sofia learn to decorate together"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi devine și mai entuziasmată văzându-l pe Moș Crăciun aterizând",
-          "Vlad și Sofia învață să decoreze împreună"
-        ]
+        }
       },
       {
         "id": "free-xmas-santas-little-helpers-ro",
@@ -4633,21 +4521,7 @@
               "nameRo": "Robotul galben de jucărie"
             }
           ]
-        },
-        "stickerEmoji": "🧝",
-        "diaryLine": "Am ajutat elfii la atelierul lui Moș Crăciun împreună cu Luca și Bianca. Cel mai mult mi-a plăcut să prind robotul galben care fugea și să legăm fundițe strălucitoare pe cadouri, în timp ce glitterul cădea ca o ninsoare magică.",
-        "continuationChoices": [
-          "Glimsi și prietenii livrează primele cadouri cu sania magică",
-          "Glimsi descoperă o cameră secretă cu jucării care prind viață noaptea"
-        ],
-        "choiceGrowth": [
-          "Glimsi learns to navigate using maps and teamwork in the snow",
-          "Luca discovers how toys come alive and helps calm them"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi învață să se orienteze cu hărți și muncă în echipă pe zăpadă",
-          "Luca descoperă cum jucăriile prind viață și ajută să le calmeze"
-        ]
+        }
       },
       {
         "id": "free-xmas-gingerbread-for-santa-ro",
@@ -4779,13 +4653,7 @@
               "nameRo": "Turtele dulci cu zâmbete de glazură"
             }
           ]
-        },
-        "stickerEmoji": "🍪",
-        "diaryLine": "Turtele dulci cu zâmbete de glazură au ieșit atât de vesele lângă bradul strălucitor, iar Rareș și Ilinca au râs cu mine când am văzut formele amuzante. Am lăsat farfuria cu grijă ca Moș Crăciun să aibă ceva bun.",
-        "continuationChoices": [
-          "Moș Crăciun ajunge și mănâncă turtele",
-          "Copiii găsesc urme de sanie dimineața"
-        ]
+        }
       },
       {
         "id": "free-xmas-opening-presents-ro",
@@ -4924,21 +4792,7 @@
               "nameRo": "căluț de lemn făcut manual"
             }
           ]
-        },
-        "stickerEmoji": "🎄",
-        "diaryLine": "Bucuria cea mai mare a fost să deschidem cadourile cu Toma și Sofia. Am găsit firimituri de la Moș Crăciun și am primit un căluț frumos de lemn pe care mi l-a făcut Sofia cu mâna ei. Am râs și ne-am jucat fericiți lângă brad.",
-        "continuationChoices": [
-          "Să facă un cadou mare pentru părinți împreună",
-          "Să construiască un fort din cutiile de cadouri"
-        ],
-        "choiceGrowth": [
-          "Glimsi and friends create a big gift for parents",
-          "Glimsi builds a fort and plays imaginatively"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi și prietenii creează un cadou mare pentru părinți",
-          "Glimsi construiește un fort și se joacă imaginativ"
-        ]
+        }
       },
       {
         "id": "free-xmas-sled-to-grandparents-ro",
@@ -5064,13 +4918,7 @@
               "nameRo": "pachetul fugar"
             }
           ]
-        },
-        "stickerEmoji": "🛷",
-        "diaryLine": "Am prins pachetul care fugea pe pantă cu Rareș și Ilinca, am râs mult la jocul cu bulgări de zăpadă și am mâncat o masă caldă plină de bucurie la bunici.",
-        "continuationChoices": [
-          "Ajută la construirea unui om de zăpadă uriaș în curtea bunicilor",
-          "Descoperă o cărare secretă prin zăpadă spre o poieniță luminoasă"
-        ]
+        }
       }
     ]
   },
@@ -5218,20 +5066,6 @@
             }
           ]
         },
-        "stickerEmoji": "🛎️",
-        "diaryLine": "The jingly bell rang through the snowy street while {friend1}, {friend2} and I sang the silliest Christmas carols. Our red bag filled with apples, walnuts and pretzels from every smiling neighbour and we laughed until our tummies hurt.",
-        "continuationChoices": [
-          "Sharing the treats with family by the fire",
-          "Building a snowman with the neighbours"
-        ],
-        "choiceGrowth": [
-          "Glimsi shares treats and feels generous",
-          "{friend1} and {friend2} build together and feel creative"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi împarte bunătăți și se simte generoasă",
-          "{friend1} și {friend2} construiesc împreună și se simt creativi"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -5405,20 +5239,6 @@
             }
           ]
         },
-        "stickerEmoji": "🦌",
-        "diaryLine": "The sleigh bells rang out as our wobbly snowman stood guard and the banner fluttered in the snow. My friends and I waved together, so happy that Santa would see we were ready.",
-        "continuationChoices": [
-          "Helping Santa unload the gifts",
-          "Following the reindeer to play in the snow"
-        ],
-        "choiceGrowth": [
-          "Glimsi shares gifts with excitement",
-          "{friend1} and {friend2} explore with the reindeer"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi împărtășește cadourile cu entuziasm",
-          "{friend1} și {friend2} explorează cu renii"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -5593,20 +5413,6 @@
             }
           ]
         },
-        "stickerEmoji": "🧝",
-        "diaryLine": "The runaway duck zigzagged through all the glitter until we stopped it with a soft cloth and a block. My friends and I finished wrapping every present together in Santa's busy workshop.",
-        "continuationChoices": [
-          "Helping test the new toys on a snowy hill",
-          "Decorating the big Christmas tree in the workshop"
-        ],
-        "choiceGrowth": [
-          "Glimsi and friends discover how toys move in snow",
-          "{friend2} takes the lead on choosing colors and lights"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi și prietenii descoperă cum se mișcă jucăriile în zăpadă",
-          "{friend2} preia conducerea la alegerea culorilor și luminilor"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -5785,20 +5591,6 @@
             }
           ]
         },
-        "stickerEmoji": "🍪",
-        "diaryLine": "The kitchen filled with flour clouds and spicy smells as we baked gingerbread cookies for Santa, rolling funny shapes and adding icing smiles before leaving the plate by the tree.",
-        "continuationChoices": [
-          "Santa leaves a thank-you note with a special surprise",
-          "The friends check the plate on Christmas morning"
-        ],
-        "choiceGrowth": [
-          "Glimsi feels extra excitement discovering Santa's note",
-          "{friend1} and {friend2} learn to check surprises together"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi simte o emoție în plus descoperind biletul lui Moș Crăciun",
-          "{friend1} și {friend2} învață să verifice surprizele împreună"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -5969,20 +5761,6 @@
             }
           ]
         },
-        "stickerEmoji": "🎄",
-        "diaryLine": "Finding Santa's crumbs under the tree filled us with wonder, then opening the giant box of smaller boxes made us laugh until we shared the handmade gifts we had created for each other.",
-        "continuationChoices": [
-          "Building a snow fort with new presents",
-          "Baking cookies using the new kitchen tools"
-        ],
-        "choiceGrowth": [
-          "{friend1} builds tall structures with friends",
-          "{friend2} mixes ingredients and shares with everyone"
-        ],
-        "choiceGrowthRo": [
-          "{friend1} construiește structuri înalte cu prietenii",
-          "{friend2} amestecă ingrediente și împărtășește cu toți"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -6155,20 +5933,6 @@
             }
           ]
         },
-        "stickerEmoji": "🛷",
-        "diaryLine": "The runaway parcel led us on a snowy chase before our snowball giggles and the coziest feast at Grandma and Grandpa's. Pulling the sled together with {friend1} and {friend2} made everything feel like the best adventure.",
-        "continuationChoices": [
-          "Building a big snow fort with the grandparents",
-          "Taking a lantern walk through the snowy woods"
-        ],
-        "choiceGrowth": [
-          "Glimsi learns to build together with family",
-          "{friend1} grows braver exploring at night"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi învață să construiască împreună cu familia",
-          "{friend1} devine mai curajos explorând noaptea"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -6341,20 +6105,6 @@
             }
           ]
         },
-        "stickerEmoji": "🛎️",
-        "diaryLine": "Am colindat cu {friend1} și {friend2} pe uliță cu clopoțelul, ne-am încurcat la cuvinte dar am râs împreună, iar sacul s-a umplut cu mere, nuci și covrigi de la vecinii zâmbitori.",
-        "continuationChoices": [
-          "Colindă cu animalele din sat",
-          "Pregătesc colaci împreună acasă"
-        ],
-        "choiceGrowth": [
-          "Glimsi learns animal sounds for new carols",
-          "{friend1} and {friend2} help bake and share"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi învață sunete de animale pentru colinde noi",
-          "{friend1} și {friend2} ajută la copt și la împărțit"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -6523,20 +6273,6 @@
             }
           ]
         },
-        "stickerEmoji": "🎅",
-        "diaryLine": "Am auzit vestea că Moș Crăciun vine în seara asta și am pregătit un banner colorat, un morcov pentru reni și un om de zăpadă clătinat care stătea de pază. Am râs mult cu {friend1} și {friend2} în curtea înzăpezită când am auzit clopoțeii.",
-        "continuationChoices": [
-          "Sania lui Moș Crăciun aterizează în curte",
-          "Prieteni decorează bradul cu luminițe și globuri"
-        ],
-        "choiceGrowth": [
-          "Glimsi becomes even more excited seeing Santa land",
-          "{friend1} and {friend2} learn to decorate together"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi devine și mai entuziasmată văzându-l pe Moș Crăciun aterizând",
-          "{friend1} și {friend2} învață să decoreze împreună"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -6705,20 +6441,6 @@
             }
           ]
         },
-        "stickerEmoji": "🧝",
-        "diaryLine": "Am ajutat elfii la atelierul lui Moș Crăciun împreună cu {friend1} și {friend2}. Cel mai mult mi-a plăcut să prind robotul galben care fugea și să legăm fundițe strălucitoare pe cadouri, în timp ce glitterul cădea ca o ninsoare magică.",
-        "continuationChoices": [
-          "Glimsi și prietenii livrează primele cadouri cu sania magică",
-          "Glimsi descoperă o cameră secretă cu jucării care prind viață noaptea"
-        ],
-        "choiceGrowth": [
-          "Glimsi learns to navigate using maps and teamwork in the snow",
-          "{friend1} discovers how toys come alive and helps calm them"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi învață să se orienteze cu hărți și muncă în echipă pe zăpadă",
-          "{friend1} descoperă cum jucăriile prind viață și ajută să le calmeze"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -6880,12 +6602,6 @@
             }
           ]
         },
-        "stickerEmoji": "🍪",
-        "diaryLine": "Turtele dulci cu zâmbete de glazură au ieșit atât de vesele lângă bradul strălucitor, iar {friend1} și {friend2} au râs cu mine când am văzut formele amuzante. Am lăsat farfuria cu grijă ca Moș Crăciun să aibă ceva bun.",
-        "continuationChoices": [
-          "Moș Crăciun ajunge și mănâncă turtele",
-          "Copiii găsesc urme de sanie dimineața"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -7054,20 +6770,6 @@
             }
           ]
         },
-        "stickerEmoji": "🎄",
-        "diaryLine": "Bucuria cea mai mare a fost să deschidem cadourile cu {friend1} și {friend2}. Am găsit firimituri de la Moș Crăciun și am primit un căluț frumos de lemn pe care mi l-a făcut {friend2} cu mâna {friend2:lui|ei}. Am râs și ne-am jucat fericiți lângă brad.",
-        "continuationChoices": [
-          "Să facă un cadou mare pentru părinți împreună",
-          "Să construiască un fort din cutiile de cadouri"
-        ],
-        "choiceGrowth": [
-          "Glimsi and friends create a big gift for parents",
-          "Glimsi builds a fort and plays imaginatively"
-        ],
-        "choiceGrowthRo": [
-          "Glimsi și prietenii creează un cadou mare pentru părinți",
-          "Glimsi construiește un fort și se joacă imaginativ"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
@@ -7223,12 +6925,6 @@
             }
           ]
         },
-        "stickerEmoji": "🛷",
-        "diaryLine": "Am prins pachetul care fugea pe pantă cu {friend1} și {friend2}, am râs mult la jocul cu bulgări de zăpadă și am mâncat o masă caldă plină de bucurie la bunici.",
-        "continuationChoices": [
-          "Ajută la construirea unui om de zăpadă uriaș în curtea bunicilor",
-          "Descoperă o cărare secretă prin zăpadă spre o poieniță luminoasă"
-        ],
         "castVariants": {
           "glimsi": {
             "male": {
