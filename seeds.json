@@ -1,5 +1,6 @@
 {
   "version": 2,
+  "libraryClonedVoices": false,
   "sections": [
     {
       "key": "emotions",
