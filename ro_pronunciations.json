@@ -4,7 +4,7 @@
     "file": "ro_stress.json",
     "about": "Stress for every Romanian word form (dexonline). Use it under these words and rules: words and rules here win."
   },
-  "final_i": "Words ending in -ți / -ști (toți, aveți, luați, povești) end in ʲʲ: a short i that is heard. One ʲ is mostly lost after the voice clone, a full i sounds like toții / poveștii. The old rule that removed the i is gone. A word not listed here ends in one ʲ. 2026-12-24.",
+  "final_i": "Words ending in -ți / -ști (toți, aveți, luați, povești) end in ʲʲ: a short i that is heard. One ʲ is mostly lost after the voice clone, a full i sounds like toții / poveștii. The old rule that removed the i is gone. A word not listed here ends in one ʲ. 2026-12-24. Except îți: one ʲ like își, since ʲʲ made it two syllables (î-ți). 2026-12-28.",
   "words": {
     "glimsi": "ˈɡlimsi",
     "matei": "maˈtej",
@@ -292,7 +292,7 @@
     "întregești": "ɨntreˈʤeʃtʲʲ", "întregiți": "ɨntreˈʤiʦʲʲ", "întreprindeați": "ɨntreprinˈdeaʦʲʲ", "întreprindeți": "ɨntreˈprindeʦʲʲ", "întâlneați": "ɨntɨlˈneaʦʲʲ", "întâlnești": "ɨntɨlˈneʃtʲʲ",
     "întâlniți": "ɨntɨlˈniʦʲʲ", "întăreați": "ɨntəˈreaʦʲʲ", "întărești": "ɨntəˈreʃtʲʲ", "întăriți": "ɨntəˈriʦʲʲ", "învecheați": "ɨnveˈkeaʦʲʲ", "învechești": "ɨnveˈkeʃtʲʲ",
     "învechiți": "ɨnveˈkiʦʲʲ", "înveți": "ɨnˈveʦʲʲ", "învingeați": "ɨnvinˈʤaʦʲʲ", "învingeți": "ɨnˈvinʤeʦʲʲ", "învrăjbiți": "ɨnvrəʒˈbiʦʲʲ", "învățați": "ɨnvəˈʦaʦʲʲ",
-    "înălțați": "ɨnəlˈʦaʦʲʲ", "înșelați": "ɨnʃeˈlaʦʲʲ", "înțelegeați": "ɨnʦeleˈʤaʦʲʲ", "înțelegeți": "ɨnʦeˈleʤeʦʲʲ", "înțelepți": "ɨnʦeˈlepʦʲʲ", "îți": "ɨʦʲʲ",
+    "înălțați": "ɨnəlˈʦaʦʲʲ", "înșelați": "ɨnʃeˈlaʦʲʲ", "înțelegeați": "ɨnʦeleˈʤaʦʲʲ", "înțelegeți": "ɨnʦeˈleʤeʦʲʲ", "înțelepți": "ɨnʦeˈlepʦʲʲ", "îți": "ˈɨʦʲ",
     "ăți": "əʦʲʲ", "ședeați": "ʃeˈdeaʦʲʲ", "ședeți": "ʃeˈdeʦʲʲ", "ștergeați": "ʃterˈʤaʦʲʲ", "ștergeți": "ˈʃterʤeʦʲʲ", "știați": "ʃtjaʦʲʲ",
     "științați": "ʃtijnˈʦaʦʲʲ", "științi": "ʃtiˈinʦʲʲ", "știți": "ʃtiʦʲʲ", "țeseați": "ʦeˈseaʦʲʲ", "țesuți": "ʦeˈsuʦʲʲ", "țineați": "ʦiˈneaʦʲʲ",
     "țineți": "ˈʦineʦʲʲ", "ținuți": "ʦiˈnuʦʲʲ", "țărănești": "ʦərəˈneʃtʲʲ"
