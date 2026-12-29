@@ -4,7 +4,7 @@
     "file": "ro_stress.json",
     "about": "Stress for every Romanian word form (dexonline). Use it under these words and rules: words and rules here win."
   },
-  "final_i": "Words ending in -ți / -ști (toți, aveți, luați, povești) end in ʲʲ: a short i that is heard. One ʲ is mostly lost after the voice clone, a full i sounds like toții / poveștii. The old rule that removed the i is gone. A word not listed here ends in one ʲ. 2026-12-24. Except îți: one ʲ like își, since ʲʲ made it two syllables (î-ți). 2026-12-28.",
+  "final_i": "Words ending in -ți / -ști (toți, aveți, luați, povești) end in ʲʲ: a short i that is heard. One ʲ is mostly lost after the voice clone, a full i sounds like toții / poveștii. The old rule that removed the i is gone. A word not listed here ends in one ʲ. 2026-12-24. Except îți: one ʲ like își, since ʲʲ made it two syllables (î-ți). 2026-12-28. Except adulți: no ʲ, since with one or two it was heard as adulții. 2026-12-30.",
   "words": {
     "glimsi": "ˈɡlimsi",
     "matei": "maˈtej",
@@ -62,7 +62,7 @@
     "acești": "aˈʧeʃtʲʲ", "acopereați": "akopeˈreaʦʲʲ", "acoperiți": "akopeˈriʦʲʲ", "acordați": "akorˈdaʦʲʲ", "acrobați": "akroˈbaʦʲʲ", "activități": "aktiviˈtəʦʲʲ",
     "activiști": "aktiˈviʃtʲʲ", "acuzați": "akuˈzaʦʲʲ", "acționați": "akʦjoˈnaʦʲʲ", "adepți": "aˈdepʦʲʲ", "aderați": "adeˈraʦʲʲ", "adevărați": "adevəˈraʦʲʲ",
     "admiteați": "admiˈteaʦʲʲ", "admiteți": "adˈmiteʦʲʲ", "admiți": "adˈmiʦʲʲ", "adolescenți": "adolesˈʧenʦʲʲ", "adoptați": "adopˈtaʦʲʲ", "adresați": "adreˈsaʦʲʲ",
-    "aduceați": "aduˈʧaʦʲʲ", "aduceți": "aˈduʧeʦʲʲ", "adulți": "aˈdulʦʲʲ", "adunați": "aduˈnaʦʲʲ", "adâncați": "adɨnˈkaʦʲʲ", "adăugați": "adəwˈɡaʦʲʲ",
+    "aduceați": "aduˈʧaʦʲʲ", "aduceți": "aˈduʧeʦʲʲ", "adulți": "aˈdulʦ", "adunați": "aduˈnaʦʲʲ", "adâncați": "adɨnˈkaʦʲʲ", "adăugați": "adəwˈɡaʦʲʲ",
     "afectați": "afekˈtaʦʲʲ", "afirmați": "afirˈmaʦʲʲ", "aflați": "aˈflaʦʲʲ", "agenți": "aˈʤenʦʲʲ", "agravați": "aɡraˈvaʦʲʲ", "ajungeați": "aʒunˈʤaʦʲʲ",
     "ajungeți": "aˈʒunʤeʦʲʲ", "ajutați": "aʒuˈtaʦʲʲ", "ajuți": "aˈʒuʦʲʲ", "alcătuiați": "alkətuˈjaʦʲʲ", "alcătuiești": "alkətuˈjeʃtʲʲ", "alcătuiți": "alkətuˈiʦʲʲ",
     "alegați": "aleˈɡaʦʲʲ", "alegeați": "aleˈʤaʦʲʲ", "alegeți": "aˈleʤeʦʲʲ", "alergați": "alerˈɡaʦʲʲ", "aliați": "aliˈaʦʲʲ", "alungați": "alunˈɡaʦʲʲ",
